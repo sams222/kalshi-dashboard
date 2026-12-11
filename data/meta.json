@@ -1,0 +1,16 @@
+{
+ "commit": "ddaa3ca",
+ "results_regenerated_utc": "2026-12-04T15:15:05.840123+00:00",
+ "daily_files": 52,
+ "study_days": 51,
+ "raw_messages": 107259218,
+ "book_updates": 82623671,
+ "trades": 1871897,
+ "trades_valid_30s": 1588568,
+ "feed_checks": 2952276,
+ "feed_matches": 2875914,
+ "sequence_gaps": 0,
+ "raw_bytes": 2940533365,
+ "checksums_verified": 52,
+ "tests_passed": 61
+}

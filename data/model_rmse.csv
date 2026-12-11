@@ -1,0 +1,6 @@
+model,rmse_c,mae_c
+Overall average,12.2001,6.7285
+Each market's average,12.2027,6.737
+Linear model: spread + imbalance,12.1939,6.7511
+Linear model: all features,12.2538,6.7054
+Gradient boosting (chosen),12.2081,6.6853

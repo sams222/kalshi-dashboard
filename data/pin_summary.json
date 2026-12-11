@@ -1,0 +1,17 @@
+{
+ "primary": {
+  "test": "PRIMARY fresh holdout Nov 23-Dec 2, 30s: Spearman (one-sided, negative)",
+  "n_series": 12,
+  "estimate": 0.2937062937062937,
+  "p": 0.8229261793835393,
+  "p_holm": 1.0,
+  "p_bh": 0.8929624499693725
+ },
+ "n_tests": 51,
+ "outcome": {
+  "markets": 480,
+  "dates": 10,
+  "brier_open_price": 0.14210721515904665,
+  "brier_open_price_plus_news": 0.14309338436722238
+ }
+}

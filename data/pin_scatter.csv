@@ -1,0 +1,27 @@
+pin,n_trades,code,adverse_move,net_edge,name,group
+0.5709,1093,KXHIGHLAX,0.4921,0.1911,Los Angeles daily high temperature,Weather
+0.531,927,KXGOLDH,0.6618,2.6327,"Gold price, hourly",Commodities and FX
+0.4952,578,KXHIGHTATL,0.672,0.3714,Atlanta daily high temperature,Weather
+0.4792,1585,KXTEMPCHIHS,4.2892,-0.9107,"Chicago temperature, hourly",Weather
+0.4624,584,KXHIGHTSEA,0.6916,0.2654,Seattle daily high temperature,Weather
+0.4401,1481,KXHIGHMIA,-3.4533,3.9825,Miami daily high temperature,Weather
+0.4365,10025,KXPALLADIUM15M,1.4849,0.9699,"Palladium up or down, 15 min",Commodities and FX
+0.4325,1023,KXHIGHCHI,0.3795,0.2725,Chicago daily high temperature,Weather
+0.4197,18567,KXBNB15M,2.0426,-0.9186,"BNB up or down, 15 min","Crypto, 15-minute"
+0.4076,17644,KXHYPE15M,0.8974,0.3169,"Hyperliquid up or down, 15 min","Crypto, 15-minute"
+0.3735,867,KXCRYPTOLEAD15M,3.8031,0.5352,"Crypto leader, 15 min","Crypto, 15-minute"
+0.358,83863,KXGOLD15M,0.7121,-0.3019,"Gold up or down, 15 min",Commodities and FX
+0.351,1136,KXHIGHNY,0.552,0.2934,New York City daily high temperature,Weather
+0.3205,3805,KXTEMPMIAH,3.6789,-0.4758,"Miami temperature, hourly",Weather
+0.3158,6782,KXBRENT15M,1.5939,0.4323,"Brent crude oil up or down, 15 min",Commodities and FX
+0.3076,22391,KXSILVER15M,0.9202,-0.2598,"Silver up or down, 15 min",Commodities and FX
+0.2952,565,KXRAIN,1.4217,0.0311,Where will it rain today,Weather
+0.2853,16663,KXCOPPER15M,1.3861,0.3941,"Copper up or down, 15 min",Commodities and FX
+0.2852,61817,KXETH15M,0.4732,0.1671,"Ethereum up or down, 15 min","Crypto, 15-minute"
+0.2758,2485,KXTEMPNYCHS,1.562,1.7919,"New York City temperature, hourly",Weather
+0.2656,59034,KXWTI15M,0.4336,0.2108,"WTI crude oil up or down, 15 min",Commodities and FX
+0.2418,978,KXTRUMPAPPROVE,1.4523,0.3783,Trump approval rating,Politics and companies
+0.2266,9740,KXPLATINUM15M,2.2068,-0.4035,"Platinum up or down, 15 min",Commodities and FX
+0.2167,17415,KXNEAR15M,2.4351,-1.6153,"NEAR up or down, 15 min","Crypto, 15-minute"
+0.1787,23753,KXNATGAS15M,1.2154,0.2319,"Natural gas up or down, 15 min",Commodities and FX
+0.1568,26585,KXDOGE15M,0.7727,0.2199,"Dogecoin up or down, 15 min","Crypto, 15-minute"

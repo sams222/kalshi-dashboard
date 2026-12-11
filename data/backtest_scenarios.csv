@@ -1,0 +1,16 @@
+scenario,scenario_order,strategy,strategy_key,net_pnl_usd,daily_mean_usd,daily_ci_low,daily_ci_high,fills,contracts,markets,spread_captured_c,adverse_move_c,net_edge_c,sweep_fill_share
+Always last in line,0,Naive (join best),naive,-804.67,-100.58,-166.2,-41.87,31451,159422.97,209,0.2991,0.6613,-0.3622,0.6508
+Always last in line,0,Avellaneda-Stoikov,avellaneda_stoikov,-70.74,-8.84,-12.33,-5.24,1056,4987.58,119,-0.3697,0.9837,-1.3534,0.6837
+Always last in line,0,Model-guided,model_guided,-256.53,-32.07,-74.47,5.27,9511,46841.65,172,0.8526,1.13,-0.2774,0.7479
+"Base case (pro-rata line, 100 ms)",1,Naive (join best),naive,-639.34,-79.92,-163.13,7.19,38732,186708.32,215,0.3781,0.6186,-0.2404,0.4879
+"Base case (pro-rata line, 100 ms)",1,Avellaneda-Stoikov,avellaneda_stoikov,-75.11,-9.39,-13.04,-5.86,1566,7523.18,138,-0.1939,0.7692,-0.9631,0.5677
+"Base case (pro-rata line, 100 ms)",1,Model-guided,model_guided,-117.06,-14.63,-58.59,27.95,11260,53248.87,174,0.9139,1.0566,-0.1427,0.5907
+Any trade at our price fills us,2,Naive (join best),naive,32.18,4.02,-102.32,115.06,70568,362350.78,243,0.5136,0.378,0.1356,0.1841
+Any trade at our price fills us,2,Avellaneda-Stoikov,avellaneda_stoikov,-54.76,-6.85,-13.7,1.92,3191,17251.59,162,0.2522,0.5132,-0.2611,0.3049
+Any trade at our price fills us,2,Model-guided,model_guided,-15.1,-1.89,-50.29,49.53,16058,78380.0,199,1.1351,0.8584,0.2768,0.3145
+No delay (0 ms),3,Naive (join best),naive,-509.14,-63.64,-142.65,15.27,41520,203563.87,213,0.4101,0.6811,-0.2709,0.4506
+No delay (0 ms),3,Avellaneda-Stoikov,avellaneda_stoikov,-65.86,-8.23,-12.7,-3.93,1290,6463.97,126,-0.1359,0.9636,-1.0995,0.5481
+No delay (0 ms),3,Model-guided,model_guided,-209.98,-26.25,-83.81,17.24,9789,47077.05,173,1.0667,1.3692,-0.3024,0.6032
+Slow (500 ms),4,Naive (join best),naive,-440.8,-55.1,-140.13,34.64,29588,140114.18,214,0.3418,0.6602,-0.3185,0.5044
+Slow (500 ms),4,Avellaneda-Stoikov,avellaneda_stoikov,-115.26,-14.41,-20.82,-8.52,2301,10774.21,145,-0.229,0.74,-0.9691,0.6271
+Slow (500 ms),4,Model-guided,model_guided,-203.32,-25.42,-64.52,12.38,11411,53134.44,176,0.7051,0.9609,-0.2557,0.5744

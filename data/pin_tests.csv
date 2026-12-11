@@ -1,0 +1,52 @@
+test,n_series,estimate,p,p_holm
+"in-sample 5s, all series: Spearman",37,-0.4459,0.0057,0.2778
+"in-sample 5s, all series: partial Spearman | activity, spread",37,-0.3991,0.0175,0.8241
+"in-sample 5s, all series: OLS AS ~ PIN + activity + spread (PIN coef, cents per unit PIN)",37,-2.8716,0.0669,1.0
+"in-sample 5s, excluding weather: Spearman",21,-0.174,0.4506,1.0
+"in-sample 5s, excluding weather: partial Spearman | activity, spread",21,-0.1074,0.6618,1.0
+"in-sample 5s, excluding weather: OLS AS ~ PIN + activity + spread (PIN coef, cents per unit PIN)",21,0.791,0.7623,1.0
+"in-sample 5s, crypto only: Spearman",10,-0.2606,0.4671,1.0
+"in-sample 5s, crypto only: partial Spearman | activity, spread",10,-0.3656,0.3731,1.0
+"in-sample 5s, crypto only: OLS AS ~ PIN + activity + spread (PIN coef, cents per unit PIN)",10,-1.4588,0.1825,1.0
+"in-sample 5s, 15-minute only: Spearman",18,-0.1207,0.6332,1.0
+"in-sample 5s, 15-minute only: partial Spearman | activity, spread",18,0.1703,0.5284,1.0
+"in-sample 5s, 15-minute only: OLS AS ~ PIN + activity + spread (PIN coef, cents per unit PIN)",18,2.8675,0.0752,1.0
+"in-sample 30s, all series: Spearman",37,-0.3971,0.0149,0.7175
+"in-sample 30s, all series: partial Spearman | activity, spread",37,-0.3323,0.0511,1.0
+"in-sample 30s, all series: OLS AS ~ PIN + activity + spread (PIN coef, cents per unit PIN)",37,-3.673,0.0245,1.0
+"in-sample 30s, excluding weather: Spearman",21,-0.2013,0.3816,1.0
+"in-sample 30s, excluding weather: partial Spearman | activity, spread",21,-0.1364,0.5776,1.0
+"in-sample 30s, excluding weather: OLS AS ~ PIN + activity + spread (PIN coef, cents per unit PIN)",21,-1.2244,0.4402,1.0
+"in-sample 30s, crypto only: Spearman",10,-0.2364,0.5109,1.0
+"in-sample 30s, crypto only: partial Spearman | activity, spread",10,0.0063,0.9882,1.0
+"in-sample 30s, crypto only: OLS AS ~ PIN + activity + spread (PIN coef, cents per unit PIN)",10,-1.0381,0.7227,1.0
+"in-sample 30s, 15-minute only: Spearman",18,-0.2033,0.4184,1.0
+"in-sample 30s, 15-minute only: partial Spearman | activity, spread",18,0.0521,0.8479,1.0
+"in-sample 30s, 15-minute only: OLS AS ~ PIN + activity + spread (PIN coef, cents per unit PIN)",18,-1.2136,0.4557,1.0
+"in-sample 300s, all series: Spearman",34,-0.5095,0.0021,0.1063
+"in-sample 300s, all series: partial Spearman | activity, spread",34,-0.4965,0.0039,0.1926
+"in-sample 300s, all series: OLS AS ~ PIN + activity + spread (PIN coef, cents per unit PIN)",34,-9.736,0.0328,1.0
+"in-sample 300s, excluding weather: Spearman",19,-0.5246,0.0211,0.9717
+"in-sample 300s, excluding weather: partial Spearman | activity, spread",19,-0.5204,0.0322,1.0
+"in-sample 300s, excluding weather: OLS AS ~ PIN + activity + spread (PIN coef, cents per unit PIN)",19,-20.2427,0.0299,1.0
+"in-sample 300s, crypto only: Spearman",9,-0.6833,0.0424,1.0
+"in-sample 300s, crypto only: partial Spearman | activity, spread",9,-0.6291,0.1301,1.0
+"in-sample 300s, crypto only: OLS AS ~ PIN + activity + spread (PIN coef, cents per unit PIN)",9,-21.8446,0.1286,1.0
+"in-sample 300s, 15-minute only: Spearman",17,-0.4338,0.0819,1.0
+"in-sample 300s, 15-minute only: partial Spearman | activity, spread",17,-0.3307,0.2286,1.0
+"in-sample 300s, 15-minute only: OLS AS ~ PIN + activity + spread (PIN coef, cents per unit PIN)",17,-14.919,0.1781,1.0
+"OOS Nov 7-22 5s, all series: Spearman",19,0.1421,0.5617,1.0
+"OOS Nov 7-22 5s, all series: partial Spearman | activity, spread",19,0.0007,0.9978,1.0
+"OOS Nov 7-22 5s, all series: OLS AS ~ PIN + activity + spread (PIN coef, cents per unit PIN)",19,-0.7821,0.4676,1.0
+"OOS Nov 7-22 30s, all series: Spearman",19,0.2702,0.2633,1.0
+"OOS Nov 7-22 30s, all series: partial Spearman | activity, spread",19,0.2293,0.376,1.0
+"OOS Nov 7-22 30s, all series: OLS AS ~ PIN + activity + spread (PIN coef, cents per unit PIN)",19,-0.6139,0.7647,1.0
+"OOS Nov 7-22 300s, all series: Spearman",14,0.0198,0.9465,1.0
+"OOS Nov 7-22 300s, all series: partial Spearman | activity, spread",14,-0.1803,0.5749,1.0
+"OOS Nov 7-22 300s, all series: OLS AS ~ PIN + activity + spread (PIN coef, cents per unit PIN)",14,-6.2279,0.6164,1.0
+"PRIMARY fresh holdout Nov 23-Dec 2, 30s: Spearman (one-sided, negative)",12,0.2937,0.8229,1.0
+"fresh holdout 30s, all series: partial Spearman | activity, spread",12,0.2616,0.4652,1.0
+"fresh holdout 30s, all series: OLS AS ~ PIN + activity + spread (PIN coef, cents per unit PIN)",12,3.2976,0.5205,1.0
+"fresh holdout 30s, excluding weather: Spearman",11,0.2909,0.3855,1.0
+"fresh holdout 30s, excluding weather: partial Spearman | activity, spread",11,0.3912,0.2978,1.0
+"fresh holdout 30s, excluding weather: OLS AS ~ PIN + activity + spread (PIN coef, cents per unit PIN)",11,4.3908,0.3198,1.0

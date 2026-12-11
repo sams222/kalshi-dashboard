@@ -1,0 +1,41 @@
+rule,rule_key,share_kept,trades_kept,edge_c
+Markout model,ml,0.1,21065,0.8374
+Widest spread first,spread,0.1,21065,1.3819
+Most lopsided book first,imbalance,0.1,21065,0.9004
+Random,random,0.1,21065,0.3732
+Markout model,ml,0.2,42129,0.8189
+Widest spread first,spread,0.2,42129,0.9531
+Most lopsided book first,imbalance,0.2,42129,0.6636
+Random,random,0.2,42129,0.3059
+Markout model,ml,0.3,63194,0.8892
+Widest spread first,spread,0.3,63194,0.7078
+Most lopsided book first,imbalance,0.3,63194,0.6859
+Random,random,0.3,63194,0.3601
+Markout model,ml,0.4,84259,0.8002
+Widest spread first,spread,0.4,84259,0.5875
+Most lopsided book first,imbalance,0.4,84259,0.6338
+Random,random,0.4,84259,0.3833
+Markout model,ml,0.5,105324,0.6653
+Widest spread first,spread,0.5,105324,0.5431
+Most lopsided book first,imbalance,0.5,105324,0.5919
+Random,random,0.5,105324,0.3756
+Markout model,ml,0.6,126388,0.5845
+Widest spread first,spread,0.6,126388,0.5112
+Most lopsided book first,imbalance,0.6,126388,0.541
+Random,random,0.6,126388,0.3673
+Markout model,ml,0.7,147453,0.5098
+Widest spread first,spread,0.7,147453,0.4683
+Most lopsided book first,imbalance,0.7,147453,0.5044
+Random,random,0.7,147453,0.3663
+Markout model,ml,0.8,168518,0.4531
+Widest spread first,spread,0.8,168518,0.4315
+Most lopsided book first,imbalance,0.8,168518,0.4652
+Random,random,0.8,168518,0.363
+Markout model,ml,0.9,189582,0.3661
+Widest spread first,spread,0.9,189582,0.388
+Most lopsided book first,imbalance,0.9,189582,0.4329
+Random,random,0.9,189582,0.3557
+Markout model,ml,1.0,210647,0.3469
+Widest spread first,spread,1.0,210647,0.3469
+Most lopsided book first,imbalance,1.0,210647,0.3469
+Random,random,1.0,210647,0.3469

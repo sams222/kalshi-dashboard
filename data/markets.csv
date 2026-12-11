@@ -1,0 +1,341 @@
+window,window_label,window_dates,code,horizon_s,n_trades,total_contracts,n_markets,n_days,official_maker_multiplier,spread_captured,adverse_move,realized_spread,maker_fee,net_edge,net_lo,net_hi,net_edge_fee_stress,name,group
+train,Training,Oct 13 - Nov 6,KXBNB15M,5,17905,291163.9,17,12,0.0,1.0081,1.3923,-0.3842,0.0,-0.3842,-1.3952,0.5033,-0.5665,"BNB up or down, 15 min","Crypto, 15-minute"
+train,Training,Oct 13 - Nov 6,KXBRENT15M,5,6268,96498.53,20,12,0.0,2.3666,1.1164,1.2502,0.0,1.2502,0.316,2.6782,1.0092,"Brent crude oil up or down, 15 min",Commodities and FX
+train,Training,Oct 13 - Nov 6,KXBTC15M,5,325220,22483833.72,13,9,0.0,0.3625,0.2536,0.1089,0.0,0.1089,-0.1368,0.433,-0.0791,"Bitcoin up or down, 15 min","Crypto, 15-minute"
+train,Training,Oct 13 - Nov 6,KXBTC2026200,5,3448,135526.99,1,13,0.0,0.6024,0.0005,0.6019,0.0,0.6019,0.5,0.7257,0.562,Bitcoin above $200k by 2027,"Crypto, long-dated"
+train,Training,Oct 13 - Nov 6,KXBTC50VS100,5,6456,75926.13,1,14,0.0,0.6304,0.0031,0.6273,0.0,0.6273,0.4886,0.7449,0.48,Bitcoin: $50k before $100k,"Crypto, long-dated"
+train,Training,Oct 13 - Nov 6,KXBTCMAX150,5,901,12303.05,1,6,1.0,0.562,0.0035,0.5585,0.0347,0.5238,0.4553,0.7158,0.5238,When will Bitcoin hit $150k,"Crypto, long-dated"
+train,Training,Oct 13 - Nov 6,KXBTCY,5,1786,30516.39,6,13,0.0,0.1983,0.0082,0.1901,0.0,0.1901,0.0811,0.3047,0.0148,Bitcoin price at the end of 2026,"Crypto, long-dated"
+train,Training,Oct 13 - Nov 6,KXCOPPER15M,5,15117,227181.39,27,14,0.0,1.85,1.1442,0.7058,0.0,0.7058,0.365,1.0428,0.4842,"Copper up or down, 15 min",Commodities and FX
+train,Training,Oct 13 - Nov 6,KXCRYPTOLEAD15M,5,721,22292.8,52,12,0.0,4.6623,6.1286,-1.4663,0.0,-1.4663,-4.0452,1.1114,-1.7782,"Crypto leader, 15 min","Crypto, 15-minute"
+train,Training,Oct 13 - Nov 6,KXDOGE15M,5,25541,501748.08,14,11,0.0,0.9522,1.038,-0.0857,0.0,-0.0857,-0.704,0.4543,-0.3002,"Dogecoin up or down, 15 min","Crypto, 15-minute"
+train,Training,Oct 13 - Nov 6,KXETH15M,5,59382,2057577.07,18,11,0.0,0.6328,0.4669,0.1659,0.0,0.1659,0.0433,0.2874,-0.004,"Ethereum up or down, 15 min","Crypto, 15-minute"
+train,Training,Oct 13 - Nov 6,KXGOLD15M,5,79629,5806529.2,29,16,0.0,0.4066,0.5937,-0.1871,0.0,-0.1871,-0.5056,0.1047,-0.3751,"Gold up or down, 15 min",Commodities and FX
+train,Training,Oct 13 - Nov 6,KXGOLDH,5,868,20805.62,29,7,0.0,3.5324,0.3022,3.2302,0.0,3.2302,1.6598,5.9084,2.8979,"Gold price, hourly",Commodities and FX
+train,Training,Oct 13 - Nov 6,KXHIGHCHI,5,985,8271.3,32,7,0.0,0.6526,0.2603,0.3922,0.0,0.3922,0.2514,0.5036,0.1209,Chicago daily high temperature,Weather
+train,Training,Oct 13 - Nov 6,KXHIGHLAX,5,1086,16981.41,37,9,0.0,0.6831,0.2039,0.4792,0.0,0.4792,0.0675,0.8653,0.2681,Los Angeles daily high temperature,Weather
+train,Training,Oct 13 - Nov 6,KXHIGHMIA,5,1423,16339.73,35,8,0.0,0.5292,-3.0982,3.6275,0.0,3.6275,0.4331,7.4676,3.3631,Miami daily high temperature,Weather
+train,Training,Oct 13 - Nov 6,KXHIGHNY,5,1100,12069.5,28,8,0.0,0.8443,0.5396,0.3047,0.0,0.3047,0.0122,0.6673,0.0327,New York City daily high temperature,Weather
+train,Training,Oct 13 - Nov 6,KXHIGHTATL,5,571,5301.29,34,9,0.0,1.0433,0.5353,0.508,0.0,0.508,0.3393,0.6555,0.254,Atlanta daily high temperature,Weather
+train,Training,Oct 13 - Nov 6,KXHIGHTSEA,5,574,4768.58,44,11,0.0,0.9571,0.5739,0.3832,0.0,0.3832,0.0453,0.6886,0.1413,Seattle daily high temperature,Weather
+train,Training,Oct 13 - Nov 6,KXHYPE15M,5,16671,407080.96,17,13,0.0,1.1735,1.1324,0.0411,0.0,0.0411,-0.6826,0.9051,-0.1627,"Hyperliquid up or down, 15 min","Crypto, 15-minute"
+train,Training,Oct 13 - Nov 6,KXNATGAS15M,5,22422,489531.52,33,18,0.0,1.3847,0.7574,0.6273,0.0,0.6273,0.1294,1.0149,0.4079,"Natural gas up or down, 15 min",Commodities and FX
+train,Training,Oct 13 - Nov 6,KXNEAR15M,5,16617,236837.28,18,12,0.0,0.7662,1.0966,-0.3304,0.0,-0.3304,-0.7233,0.1218,-0.4923,"NEAR up or down, 15 min","Crypto, 15-minute"
+train,Training,Oct 13 - Nov 6,KXPALLADIUM15M,5,9381,141373.2,24,16,0.0,2.4849,1.8901,0.5948,0.0,0.5948,-0.1739,1.4781,0.3374,"Palladium up or down, 15 min",Commodities and FX
+train,Training,Oct 13 - Nov 6,KXPLATINUM15M,5,8959,163247.84,29,16,0.0,1.7458,1.1906,0.5552,0.0,0.5552,0.0339,1.0154,0.3275,"Platinum up or down, 15 min",Commodities and FX
+train,Training,Oct 13 - Nov 6,KXRAIN,5,541,7367.17,22,7,0.0,1.4532,1.0031,0.4501,0.0,0.4501,-0.0961,0.8447,0.2411,Where will it rain today,Weather
+train,Training,Oct 13 - Nov 6,KXSATOSHIBTCYEAR,5,1152,18234.42,1,11,0.0,0.5175,-0.0254,0.5429,0.0,0.5429,0.5,0.5552,0.4765,Will Satoshi move any Bitcoin,"Crypto, long-dated"
+train,Training,Oct 13 - Nov 6,KXSILVER15M,5,21252,809008.73,24,14,0.0,0.6987,0.9738,-0.2751,0.0,-0.2751,-0.9414,0.2176,-0.4641,"Silver up or down, 15 min",Commodities and FX
+train,Training,Oct 13 - Nov 6,KXSOL15M,5,25900,698265.96,13,10,0.0,0.8101,0.4122,0.3979,0.0,0.3979,-0.1733,0.9088,0.195,"Solana up or down, 15 min","Crypto, 15-minute"
+train,Training,Oct 13 - Nov 6,KXSOL26500,5,572,4259.72,1,10,0.0,0.6594,0.1379,0.5215,0.0,0.5215,0.4818,0.628,0.463,Solana above $500 at the end of 2026,"Crypto, long-dated"
+train,Training,Oct 13 - Nov 6,KXTEMPCHIHS,5,1251,20817.69,25,10,0.0,3.3677,3.3325,0.0351,0.0,0.0351,-1.1029,1.1593,-0.2024,"Chicago temperature, hourly",Weather
+train,Training,Oct 13 - Nov 6,KXTEMPMIAH,5,3330,69497.51,24,8,0.0,3.4808,1.8856,1.5952,0.0,1.5952,0.5268,2.4009,1.3526,"Miami temperature, hourly",Weather
+train,Training,Oct 13 - Nov 6,KXTEMPNYCHS,5,1600,33836.15,22,7,0.0,3.3693,1.3266,2.0426,0.0,2.0426,1.2929,2.6767,1.837,"New York City temperature, hourly",Weather
+train,Training,Oct 13 - Nov 6,KXTRUMPAPPROVE,5,947,33865.06,27,6,0.0,1.8193,1.8401,-0.0208,0.0,-0.0208,-0.315,0.6084,-0.2184,Trump approval rating,Politics and companies
+train,Training,Oct 13 - Nov 6,KXWTI15M,5,56908,2082101.13,32,18,0.0,0.6246,0.3546,0.27,0.0,0.27,0.0562,0.4648,0.0858,"WTI crude oil up or down, 15 min",Commodities and FX
+train,Training,Oct 13 - Nov 6,KXXRP15M,5,16553,506524.75,10,10,0.0,0.805,0.5163,0.2887,0.0,0.2887,-0.0307,0.5983,0.1156,"XRP up or down, 15 min","Crypto, 15-minute"
+train,Training,Oct 13 - Nov 6,KXZEC15M,5,10270,202936.22,12,10,0.0,1.0214,1.0178,0.0036,0.0,0.0036,-0.6716,0.743,-0.1981,"Zcash up or down, 15 min","Crypto, 15-minute"
+train,Training,Oct 13 - Nov 6,KXBNB15M,30,16196,241746.4,17,12,0.0,1.124,2.0426,-0.9186,0.0,-0.9186,-2.6856,0.5553,-1.1321,"BNB up or down, 15 min","Crypto, 15-minute"
+train,Training,Oct 13 - Nov 6,KXBRENT15M,30,5270,78573.11,18,11,0.0,2.0262,1.5939,0.4323,0.0,0.4323,-0.2978,1.2726,0.1652,"Brent crude oil up or down, 15 min",Commodities and FX
+train,Training,Oct 13 - Nov 6,KXBTC15M,30,294781,18516258.17,12,9,0.0,0.4152,-0.1216,0.5369,0.0,0.5369,-0.1849,1.5584,0.3116,"Bitcoin up or down, 15 min","Crypto, 15-minute"
+train,Training,Oct 13 - Nov 6,KXBTC2026200,30,3438,134608.09,1,13,0.0,0.6002,0.0005,0.5997,0.0,0.5997,0.5,0.7269,0.5599,Bitcoin above $200k by 2027,"Crypto, long-dated"
+train,Training,Oct 13 - Nov 6,KXBTC50VS100,30,6424,75226.7,1,14,0.0,0.6316,0.0384,0.5932,0.0,0.5932,0.4857,0.6785,0.446,Bitcoin: $50k before $100k,"Crypto, long-dated"
+train,Training,Oct 13 - Nov 6,KXBTCMAX150,30,899,12302.35,1,6,1.0,0.562,0.0035,0.5585,0.0347,0.5238,0.4553,0.7161,0.5238,When will Bitcoin hit $150k,"Crypto, long-dated"
+train,Training,Oct 13 - Nov 6,KXBTCY,30,1783,29986.75,6,13,0.0,0.2,0.0089,0.1911,0.0,0.1911,0.075,0.2927,0.0147,Bitcoin price at the end of 2026,"Crypto, long-dated"
+train,Training,Oct 13 - Nov 6,KXCOPPER15M,30,13315,188146.02,24,13,0.0,1.7802,1.3861,0.3941,0.0,0.3941,-0.513,1.3087,0.1529,"Copper up or down, 15 min",Commodities and FX
+train,Training,Oct 13 - Nov 6,KXCRYPTOLEAD15M,30,533,13965.65,48,11,0.0,4.3383,3.8031,0.5352,0.0,0.5352,-2.6335,3.7895,0.24,"Crypto leader, 15 min","Crypto, 15-minute"
+train,Training,Oct 13 - Nov 6,KXDOGE15M,30,23136,425061.58,14,11,0.0,0.9926,0.7727,0.2199,0.0,0.2199,-0.4732,0.9141,-0.0186,"Dogecoin up or down, 15 min","Crypto, 15-minute"
+train,Training,Oct 13 - Nov 6,KXETH15M,30,52248,1653598.54,17,11,0.0,0.6403,0.4732,0.1671,0.0,0.1671,-0.4557,0.7376,-0.0255,"Ethereum up or down, 15 min","Crypto, 15-minute"
+train,Training,Oct 13 - Nov 6,KXGOLD15M,30,69017,4748784.2,27,14,0.0,0.4102,0.7121,-0.3019,0.0,-0.3019,-0.9218,0.3293,-0.5117,"Gold up or down, 15 min",Commodities and FX
+train,Training,Oct 13 - Nov 6,KXGOLDH,30,819,20153.51,29,7,0.0,3.2945,0.6618,2.6327,0.0,2.6327,0.6241,5.8657,2.2995,"Gold price, hourly",Commodities and FX
+train,Training,Oct 13 - Nov 6,KXHIGHCHI,30,978,8236.53,32,7,0.0,0.6519,0.3795,0.2725,0.0,0.2725,0.0822,0.4596,0.0013,Chicago daily high temperature,Weather
+train,Training,Oct 13 - Nov 6,KXHIGHLAX,30,1085,16979.41,37,9,0.0,0.6831,0.4921,0.1911,0.0,0.1911,-0.0461,0.4419,-0.02,Los Angeles daily high temperature,Weather
+train,Training,Oct 13 - Nov 6,KXHIGHMIA,30,1419,16320.26,35,8,0.0,0.5293,-3.4533,3.9825,0.0,3.9825,0.4397,8.2487,3.7181,Miami daily high temperature,Weather
+train,Training,Oct 13 - Nov 6,KXHIGHNY,30,1092,12033.18,28,8,0.0,0.8454,0.552,0.2934,0.0,0.2934,0.0523,0.6613,0.0219,New York City daily high temperature,Weather
+train,Training,Oct 13 - Nov 6,KXHIGHTATL,30,567,5287.29,34,9,0.0,1.0434,0.672,0.3714,0.0,0.3714,0.1684,0.5588,0.1179,Atlanta daily high temperature,Weather
+train,Training,Oct 13 - Nov 6,KXHIGHTSEA,30,573,4764.58,44,11,0.0,0.957,0.6916,0.2654,0.0,0.2654,-0.0242,0.5759,0.0237,Seattle daily high temperature,Weather
+train,Training,Oct 13 - Nov 6,KXHYPE15M,30,14756,322589.56,16,12,0.0,1.2143,0.8974,0.3169,0.0,0.3169,-1.0992,1.8645,0.0734,"Hyperliquid up or down, 15 min","Crypto, 15-minute"
+train,Training,Oct 13 - Nov 6,KXNATGAS15M,30,20613,427998.74,32,18,0.0,1.4473,1.2154,0.2319,0.0,0.2319,-0.5122,0.8417,-0.0126,"Natural gas up or down, 15 min",Commodities and FX
+train,Training,Oct 13 - Nov 6,KXNEAR15M,30,14336,197754.31,17,11,0.0,0.8198,2.4351,-1.6153,0.0,-1.6153,-2.9235,-0.3405,-1.7996,"NEAR up or down, 15 min","Crypto, 15-minute"
+train,Training,Oct 13 - Nov 6,KXPALLADIUM15M,30,7400,96565.01,23,16,0.0,2.4548,1.4849,0.9699,0.0,0.9699,-0.8529,3.6383,0.6649,"Palladium up or down, 15 min",Commodities and FX
+train,Training,Oct 13 - Nov 6,KXPLATINUM15M,30,7867,138684.68,28,16,0.0,1.8033,2.2068,-0.4035,0.0,-0.4035,-1.3651,0.3279,-0.6505,"Platinum up or down, 15 min",Commodities and FX
+train,Training,Oct 13 - Nov 6,KXRAIN,30,534,7343.71,21,7,0.0,1.4528,1.4217,0.0311,0.0,0.0311,-0.9057,0.7037,-0.1774,Where will it rain today,Weather
+train,Training,Oct 13 - Nov 6,KXSATOSHIBTCYEAR,30,1109,18160.36,1,11,0.0,0.5176,-0.0255,0.5431,0.0,0.5431,0.5,0.5552,0.4767,Will Satoshi move any Bitcoin,"Crypto, long-dated"
+train,Training,Oct 13 - Nov 6,KXSILVER15M,30,18507,677827.6,24,14,0.0,0.6604,0.9202,-0.2598,0.0,-0.2598,-0.8177,0.2086,-0.4621,"Silver up or down, 15 min",Commodities and FX
+train,Training,Oct 13 - Nov 6,KXSOL15M,30,22496,552610.56,13,10,0.0,0.7841,-0.1109,0.895,0.0,0.895,-0.1718,2.4632,0.6689,"Solana up or down, 15 min","Crypto, 15-minute"
+train,Training,Oct 13 - Nov 6,KXSOL26500,30,568,4255.04,1,10,0.0,0.6596,0.1259,0.5337,0.0,0.5337,0.4929,0.6341,0.4752,Solana above $500 at the end of 2026,"Crypto, long-dated"
+train,Training,Oct 13 - Nov 6,KXTEMPCHIHS,30,1194,20271.45,24,10,0.0,3.3785,4.2892,-0.9107,0.0,-0.9107,-2.3203,0.4466,-1.1509,"Chicago temperature, hourly",Weather
+train,Training,Oct 13 - Nov 6,KXTEMPMIAH,30,3217,65195.32,24,8,0.0,3.2031,3.6789,-0.4758,0.0,-0.4758,-2.1244,0.8986,-0.7196,"Miami temperature, hourly",Weather
+train,Training,Oct 13 - Nov 6,KXTEMPNYCHS,30,1539,32939.68,22,7,0.0,3.3539,1.562,1.7919,0.0,1.7919,0.8265,2.5171,1.5862,"New York City temperature, hourly",Weather
+train,Training,Oct 13 - Nov 6,KXTRUMPAPPROVE,30,941,32733.65,27,6,0.0,1.8306,1.4523,0.3783,0.0,0.3783,0.0867,0.5722,0.1773,Trump approval rating,Politics and companies
+train,Training,Oct 13 - Nov 6,KXWTI15M,30,50596,1799039.75,30,18,0.0,0.6444,0.4336,0.2108,0.0,0.2108,-0.0499,0.4635,0.0056,"WTI crude oil up or down, 15 min",Commodities and FX
+train,Training,Oct 13 - Nov 6,KXXRP15M,30,15128,425777.07,9,9,0.0,0.9306,-0.0552,0.9857,0.0,0.9857,0.3464,1.5094,0.782,"XRP up or down, 15 min","Crypto, 15-minute"
+train,Training,Oct 13 - Nov 6,KXZEC15M,30,8347,152698.7,12,10,0.0,0.9517,1.5762,-0.6245,0.0,-0.6245,-2.7386,0.9975,-0.8453,"Zcash up or down, 15 min","Crypto, 15-minute"
+train,Training,Oct 13 - Nov 6,KXBNB15M,300,3589,52358.32,9,8,0.0,1.2736,-2.5581,3.8317,0.0,3.8317,-5.3743,14.4097,3.5223,"BNB up or down, 15 min","Crypto, 15-minute"
+train,Training,Oct 13 - Nov 6,KXBRENT15M,300,814,12153.96,13,9,0.0,2.2735,3.7528,-1.4793,0.0,-1.4793,-5.3,3.9865,-1.8229,"Brent crude oil up or down, 15 min",Commodities and FX
+train,Training,Oct 13 - Nov 6,KXBTC15M,300,106232,6106658.54,10,8,0.0,0.482,0.8632,-0.3812,0.0,-0.3812,-2.4647,1.3251,-0.7129,"Bitcoin up or down, 15 min","Crypto, 15-minute"
+train,Training,Oct 13 - Nov 6,KXBTC2026200,300,3249,110587.18,1,13,0.0,0.6126,0.002,0.6106,0.0,0.6106,0.5,0.7452,0.5712,Bitcoin above $200k by 2027,"Crypto, long-dated"
+train,Training,Oct 13 - Nov 6,KXBTC50VS100,300,6043,72841.5,1,14,0.0,0.6334,0.0828,0.5505,0.0,0.5505,0.5104,0.579,0.4031,Bitcoin: $50k before $100k,"Crypto, long-dated"
+train,Training,Oct 13 - Nov 6,KXBTCMAX150,300,818,11981.58,1,6,1.0,0.5636,0.0035,0.5601,0.0344,0.5257,0.4553,0.7481,0.5257,When will Bitcoin hit $150k,"Crypto, long-dated"
+train,Training,Oct 13 - Nov 6,KXBTCY,300,1756,29682.83,6,13,0.0,0.2009,-0.0334,0.2344,0.0,0.2344,0.0998,0.3345,0.0576,Bitcoin price at the end of 2026,"Crypto, long-dated"
+train,Training,Oct 13 - Nov 6,KXCOPPER15M,300,4446,54061.05,16,9,0.0,1.6667,1.586,0.0807,0.0,0.0807,-3.3823,3.0887,-0.2032,"Copper up or down, 15 min",Commodities and FX
+train,Training,Oct 13 - Nov 6,KXDOGE15M,300,7365,132279.09,10,9,0.0,0.9203,3.3034,-2.3832,0.0,-2.3832,-5.9084,1.8446,-2.6936,"Dogecoin up or down, 15 min","Crypto, 15-minute"
+train,Training,Oct 13 - Nov 6,KXETH15M,300,12014,305805.34,9,6,0.0,0.5908,-0.874,1.4648,0.0,1.4648,-1.073,6.952,1.2129,"Ethereum up or down, 15 min","Crypto, 15-minute"
+train,Training,Oct 13 - Nov 6,KXGOLD15M,300,26115,1178328.2,12,6,0.0,0.4788,0.1673,0.3115,0.0,0.3115,-1.4551,2.0843,-0.0281,"Gold up or down, 15 min",Commodities and FX
+train,Training,Oct 13 - Nov 6,KXGOLDH,300,521,14209.56,23,6,0.0,2.343,-2.71,5.0529,0.0,5.0529,0.956,9.2513,4.7179,"Gold price, hourly",Commodities and FX
+train,Training,Oct 13 - Nov 6,KXHIGHCHI,300,867,7305.44,31,7,0.0,0.6507,0.6523,-0.0016,0.0,-0.0016,-0.3309,0.4101,-0.266,Chicago daily high temperature,Weather
+train,Training,Oct 13 - Nov 6,KXHIGHLAX,300,975,15869.0,37,9,0.0,0.6556,0.5833,0.0723,0.0,0.0723,-0.4014,0.4242,-0.1314,Los Angeles daily high temperature,Weather
+train,Training,Oct 13 - Nov 6,KXHIGHMIA,300,1307,15168.17,35,8,0.0,0.5005,-3.672,4.1724,0.0,4.1724,0.3438,8.5242,3.9061,Miami daily high temperature,Weather
+train,Training,Oct 13 - Nov 6,KXHIGHNY,300,882,10244.28,28,8,0.0,0.7993,0.6223,0.177,0.0,0.177,-0.2624,0.7273,-0.1,New York City daily high temperature,Weather
+train,Training,Oct 13 - Nov 6,KXHIGHTATL,300,548,5178.31,34,9,0.0,1.0497,0.6145,0.4353,0.0,0.4353,0.2027,0.6225,0.1837,Atlanta daily high temperature,Weather
+train,Training,Oct 13 - Nov 6,KXHIGHTSEA,300,534,4499.76,42,11,0.0,0.8747,1.1949,-0.3202,0.0,-0.3202,-0.9903,0.3857,-0.5587,Seattle daily high temperature,Weather
+train,Training,Oct 13 - Nov 6,KXHYPE15M,300,4348,79066.63,14,10,0.0,1.1185,4.1441,-3.0255,0.0,-3.0255,-14.0683,6.0091,-3.3204,"Hyperliquid up or down, 15 min","Crypto, 15-minute"
+train,Training,Oct 13 - Nov 6,KXNATGAS15M,300,7329,127249.17,20,15,0.0,1.5249,1.8943,-0.3694,0.0,-0.3694,-4.0264,2.7892,-0.7215,"Natural gas up or down, 15 min",Commodities and FX
+train,Training,Oct 13 - Nov 6,KXNEAR15M,300,2956,41297.01,8,7,0.0,1.0026,2.0413,-1.0387,0.0,-1.0387,-5.1658,6.7138,-1.2867,"NEAR up or down, 15 min","Crypto, 15-minute"
+train,Training,Oct 13 - Nov 6,KXPALLADIUM15M,300,1459,14407.24,12,10,0.0,1.9075,2.1637,-0.2562,0.0,-0.2562,-2.0746,2.2227,-0.619,"Palladium up or down, 15 min",Commodities and FX
+train,Training,Oct 13 - Nov 6,KXPLATINUM15M,300,2048,31641.82,19,12,0.0,1.8333,0.31,1.5234,0.0,1.5234,-6.5235,7.9438,1.179,"Platinum up or down, 15 min",Commodities and FX
+train,Training,Oct 13 - Nov 6,KXSATOSHIBTCYEAR,300,821,17386.41,1,11,0.0,0.5184,-0.0266,0.545,0.0,0.545,0.5,0.5559,0.4788,Will Satoshi move any Bitcoin,"Crypto, long-dated"
+train,Training,Oct 13 - Nov 6,KXSILVER15M,300,4657,138772.69,10,8,0.0,0.7424,-1.3432,2.0856,0.0,2.0856,-1.9999,6.0632,1.7681,"Silver up or down, 15 min",Commodities and FX
+train,Training,Oct 13 - Nov 6,KXSOL15M,300,4231,90784.62,8,7,0.0,0.5519,-0.7808,1.3326,0.0,1.3326,-0.9817,3.4526,1.1061,"Solana up or down, 15 min","Crypto, 15-minute"
+train,Training,Oct 13 - Nov 6,KXSOL26500,300,536,4200.86,1,10,0.0,0.6616,0.074,0.5876,0.0,0.5876,0.5511,0.6579,0.5292,Solana above $500 at the end of 2026,"Crypto, long-dated"
+train,Training,Oct 13 - Nov 6,KXTEMPCHIHS,300,886,15063.86,20,9,0.0,3.2997,4.6956,-1.3959,0.0,-1.3959,-3.5239,0.3029,-1.6448,"Chicago temperature, hourly",Weather
+train,Training,Oct 13 - Nov 6,KXTEMPMIAH,300,2386,41927.01,22,8,0.0,2.4554,1.2452,1.2102,0.0,1.2102,-1.8794,4.4944,0.9823,"Miami temperature, hourly",Weather
+train,Training,Oct 13 - Nov 6,KXTEMPNYCHS,300,1021,19899.46,17,6,0.0,3.2425,1.4972,1.7452,0.0,1.7452,0.7304,3.0209,1.5173,"New York City temperature, hourly",Weather
+train,Training,Oct 13 - Nov 6,KXTRUMPAPPROVE,300,901,30081.97,27,6,0.0,1.763,1.7763,-0.0133,0.0,-0.0133,-0.533,0.7612,-0.2094,Trump approval rating,Politics and companies
+train,Training,Oct 13 - Nov 6,KXWTI15M,300,16947,579733.2,24,15,0.0,0.6466,1.2414,-0.5948,0.0,-0.5948,-3.0982,1.7005,-0.8727,"WTI crude oil up or down, 15 min",Commodities and FX
+train,Training,Oct 13 - Nov 6,KXXRP15M,300,3572,73416.23,7,7,0.0,0.6353,0.8099,-0.1745,0.0,-0.1745,-5.6896,6.2802,-0.4808,"XRP up or down, 15 min","Crypto, 15-minute"
+train,Training,Oct 13 - Nov 6,KXZEC15M,300,2418,39828.9,7,6,0.0,1.0095,-5.9567,6.9662,0.0,6.9662,0.6546,14.3098,6.6406,"Zcash up or down, 15 min","Crypto, 15-minute"
+holdout,Validation + test,Nov 7 - 22,KXBNB15M,5,8448,175151.98,10,8,0.0,0.8516,0.8351,0.0165,0.0,0.0165,-0.3647,0.3411,-0.1776,"BNB up or down, 15 min","Crypto, 15-minute"
+holdout,Validation + test,Nov 7 - 22,KXBRENT15M,5,6063,119316.89,17,11,0.0,2.2041,1.4952,0.7089,0.0,0.7089,-0.1082,1.3401,0.4562,"Brent crude oil up or down, 15 min",Commodities and FX
+holdout,Validation + test,Nov 7 - 22,KXBRENTD,5,659,40152.07,20,8,0.0,5.5155,3.5229,1.9925,0.0,1.9925,-0.1954,2.2012,1.7119,"Brent crude oil price, daily",Commodities and FX
+holdout,Validation + test,Nov 7 - 22,KXBTC15M,5,203011,16354288.42,12,8,0.0,0.3312,0.4748,-0.1436,0.0,-0.1436,-0.5406,0.0893,-0.316,"Bitcoin up or down, 15 min","Crypto, 15-minute"
+holdout,Validation + test,Nov 7 - 22,KXBTC50VS100,5,2023,124557.8,1,9,0.0,2.1632,0.7218,1.4414,0.0,1.4414,0.4138,2.0457,1.0729,Bitcoin: $50k before $100k,"Crypto, long-dated"
+holdout,Validation + test,Nov 7 - 22,KXCOPPER15M,5,11758,130829.63,14,8,0.0,2.216,1.4007,0.8153,0.0,0.8153,0.3793,1.2238,0.6125,"Copper up or down, 15 min",Commodities and FX
+holdout,Validation + test,Nov 7 - 22,KXDOGE15M,5,15739,453436.87,8,7,0.0,1.1404,1.3863,-0.2459,0.0,-0.2459,-0.7697,0.2746,-0.4741,"Dogecoin up or down, 15 min","Crypto, 15-minute"
+holdout,Validation + test,Nov 7 - 22,KXETH15M,5,33226,1543055.0,10,8,0.0,0.5009,0.4424,0.0585,0.0,0.0585,-0.1616,0.339,-0.1365,"Ethereum up or down, 15 min","Crypto, 15-minute"
+holdout,Validation + test,Nov 7 - 22,KXGOLD15M,5,77699,5801557.18,22,9,0.0,0.3907,0.2556,0.1352,0.0,0.1352,0.0323,0.2549,-0.0257,"Gold up or down, 15 min",Commodities and FX
+holdout,Validation + test,Nov 7 - 22,KXGOLDH,5,1069,23139.2,29,5,0.0,3.4897,1.8931,1.5966,0.0,1.5966,0.7348,2.4076,1.2837,"Gold price, hourly",Commodities and FX
+holdout,Validation + test,Nov 7 - 22,KXHIGHAUS,5,524,4876.48,26,6,0.0,1.6095,0.4199,1.1896,0.0,1.1896,0.4215,2.2755,0.9362,Austin daily high temperature,Weather
+holdout,Validation + test,Nov 7 - 22,KXHIGHCHI,5,1414,10119.07,24,5,0.0,0.8679,0.2458,0.6221,0.0,0.6221,0.4677,0.7807,0.3891,Chicago daily high temperature,Weather
+holdout,Validation + test,Nov 7 - 22,KXHIGHLAX,5,1178,16169.82,30,6,0.0,1.1318,0.9314,0.2004,0.0,0.2004,-0.5065,0.7906,-0.0673,Los Angeles daily high temperature,Weather
+holdout,Validation + test,Nov 7 - 22,KXHYPE15M,5,7880,201653.62,7,6,0.0,0.8369,1.088,-0.2511,0.0,-0.2511,-0.9362,0.4657,-0.3995,"Hyperliquid up or down, 15 min","Crypto, 15-minute"
+holdout,Validation + test,Nov 7 - 22,KXNATGAS15M,5,20754,439591.53,20,9,0.0,1.7912,1.6056,0.1856,0.0,0.1856,-0.7995,0.9422,-0.0658,"Natural gas up or down, 15 min",Commodities and FX
+holdout,Validation + test,Nov 7 - 22,KXNEAR15M,5,3866,46337.26,5,5,0.0,0.311,0.3779,-0.0669,0.0,-0.0669,-0.2322,0.042,-0.14,"NEAR up or down, 15 min","Crypto, 15-minute"
+holdout,Validation + test,Nov 7 - 22,KXPALLADIUM15M,5,6211,115855.02,12,8,0.0,2.7119,1.6755,1.0364,0.0,1.0364,-0.5402,1.9166,0.7794,"Palladium up or down, 15 min",Commodities and FX
+holdout,Validation + test,Nov 7 - 22,KXPLATINUM15M,5,5771,73146.3,10,6,0.0,1.6901,1.3519,0.3381,0.0,0.3381,-0.2606,1.0379,0.123,"Platinum up or down, 15 min",Commodities and FX
+holdout,Validation + test,Nov 7 - 22,KXSATOSHIBTCYEAR,5,542,10522.66,1,7,0.0,0.5,0.0,0.5,0.0,0.5,0.5,0.5,0.4381,Will Satoshi move any Bitcoin,"Crypto, long-dated"
+holdout,Validation + test,Nov 7 - 22,KXSILVER15M,5,17906,750752.06,16,7,0.0,0.7962,1.433,-0.6367,0.0,-0.6367,-1.7355,0.2234,-0.8799,"Silver up or down, 15 min",Commodities and FX
+holdout,Validation + test,Nov 7 - 22,KXSOL15M,5,20104,749396.08,11,10,0.0,0.7348,0.9439,-0.2091,0.0,-0.2091,-0.5111,0.1575,-0.3987,"Solana up or down, 15 min","Crypto, 15-minute"
+holdout,Validation + test,Nov 7 - 22,KXTEMPCHIHS,5,1130,18828.91,12,5,0.0,4.1291,2.987,1.1421,0.0,1.1421,0.2111,1.5892,0.8464,"Chicago temperature, hourly",Weather
+holdout,Validation + test,Nov 7 - 22,KXTEMPMIAH,5,1428,24446.09,14,5,0.0,2.8941,2.0312,0.8629,0.0,0.8629,-0.5925,2.0638,0.6207,"Miami temperature, hourly",Weather
+holdout,Validation + test,Nov 7 - 22,KXWTI15M,5,30964,1056887.45,22,11,0.0,0.9684,0.7313,0.2371,0.0,0.2371,-0.0789,0.6064,0.0353,"WTI crude oil up or down, 15 min",Commodities and FX
+holdout,Validation + test,Nov 7 - 22,KXXRP15M,5,37751,1474637.17,18,12,0.0,0.6308,0.4721,0.1587,0.0,0.1587,-0.0655,0.3956,-0.0385,"XRP up or down, 15 min","Crypto, 15-minute"
+holdout,Validation + test,Nov 7 - 22,KXZEC15M,5,12090,297236.58,8,5,0.0,1.1911,0.8218,0.3693,0.0,0.3693,-0.3362,0.6359,0.1578,"Zcash up or down, 15 min","Crypto, 15-minute"
+holdout,Validation + test,Nov 7 - 22,KXBNB15M,30,7104,138404.93,10,8,0.0,0.8719,1.1302,-0.2583,0.0,-0.2583,-2.0957,0.9707,-0.4902,"BNB up or down, 15 min","Crypto, 15-minute"
+holdout,Validation + test,Nov 7 - 22,KXBRENT15M,30,5245,95845.3,17,11,0.0,2.2431,1.4039,0.8392,0.0,0.8392,-0.5141,2.0753,0.5549,"Brent crude oil up or down, 15 min",Commodities and FX
+holdout,Validation + test,Nov 7 - 22,KXBRENTD,30,651,39267.4,19,7,0.0,5.551,2.2845,3.2664,0.0,3.2664,-0.4897,3.6599,2.9839,"Brent crude oil price, daily",Commodities and FX
+holdout,Validation + test,Nov 7 - 22,KXBTC15M,30,180174,13428106.43,12,8,0.0,0.3603,0.7711,-0.4108,0.0,-0.4108,-1.1219,0.1017,-0.6163,"Bitcoin up or down, 15 min","Crypto, 15-minute"
+holdout,Validation + test,Nov 7 - 22,KXBTC50VS100,30,2004,123962.67,1,9,0.0,2.1698,1.3935,0.7763,0.0,0.7763,0.4693,0.9322,0.4081,Bitcoin: $50k before $100k,"Crypto, long-dated"
+holdout,Validation + test,Nov 7 - 22,KXCOPPER15M,30,10650,109120.03,14,8,0.0,2.2759,1.7017,0.5742,0.0,0.5742,-0.8265,1.9199,0.3452,"Copper up or down, 15 min",Commodities and FX
+holdout,Validation + test,Nov 7 - 22,KXDOGE15M,30,13346,355441.17,8,7,0.0,1.1747,0.6194,0.5553,0.0,0.5553,-0.5807,1.857,0.303,"Dogecoin up or down, 15 min","Crypto, 15-minute"
+holdout,Validation + test,Nov 7 - 22,KXETH15M,30,28693,1287859.24,10,8,0.0,0.5139,0.1608,0.3531,0.0,0.3531,-0.5244,0.9877,0.1281,"Ethereum up or down, 15 min","Crypto, 15-minute"
+holdout,Validation + test,Nov 7 - 22,KXGOLD15M,30,69696,4911480.7,22,9,0.0,0.3972,0.3127,0.0845,0.0,0.0845,-0.1418,0.3039,-0.0944,"Gold up or down, 15 min",Commodities and FX
+holdout,Validation + test,Nov 7 - 22,KXGOLDH,30,980,21603.4,28,5,0.0,2.9334,2.1255,0.8078,0.0,0.8078,-0.2908,2.2821,0.4901,"Gold price, hourly",Commodities and FX
+holdout,Validation + test,Nov 7 - 22,KXHIGHAUS,30,522,4867.48,26,6,0.0,1.6114,0.5976,1.0138,0.0,1.0138,0.0564,2.2599,0.7607,Austin daily high temperature,Weather
+holdout,Validation + test,Nov 7 - 22,KXHIGHCHI,30,1414,10119.07,24,5,0.0,0.8679,0.3042,0.5637,0.0,0.5637,0.3806,0.7675,0.3307,Chicago daily high temperature,Weather
+holdout,Validation + test,Nov 7 - 22,KXHIGHLAX,30,1166,15957.31,30,6,0.0,1.1375,1.0146,0.1228,0.0,0.1228,-0.6136,0.77,-0.1461,Los Angeles daily high temperature,Weather
+holdout,Validation + test,Nov 7 - 22,KXHYPE15M,30,6920,159931.59,7,6,0.0,0.9732,1.1369,-0.1636,0.0,-0.1636,-1.7673,0.8971,-0.3359,"Hyperliquid up or down, 15 min","Crypto, 15-minute"
+holdout,Validation + test,Nov 7 - 22,KXNATGAS15M,30,18826,364563.77,19,9,0.0,1.7484,2.5098,-0.7614,0.0,-0.7614,-3.4603,1.6888,-1.0339,"Natural gas up or down, 15 min",Commodities and FX
+holdout,Validation + test,Nov 7 - 22,KXNEAR15M,30,3395,38878.04,5,5,0.0,0.3406,0.7225,-0.3819,0.0,-0.3819,-0.7363,0.0728,-0.467,"NEAR up or down, 15 min","Crypto, 15-minute"
+holdout,Validation + test,Nov 7 - 22,KXPALLADIUM15M,30,4992,84408.56,11,7,0.0,2.3557,2.6869,-0.3312,0.0,-0.3312,-1.8917,0.7774,-0.5864,"Palladium up or down, 15 min",Commodities and FX
+holdout,Validation + test,Nov 7 - 22,KXPLATINUM15M,30,5286,61888.95,10,6,0.0,1.6035,1.0144,0.5891,0.0,0.5891,-0.1022,2.015,0.3553,"Platinum up or down, 15 min",Commodities and FX
+holdout,Validation + test,Nov 7 - 22,KXSATOSHIBTCYEAR,30,534,10440.4,1,7,0.0,0.5,0.0,0.5,0.0,0.5,0.5,0.5,0.438,Will Satoshi move any Bitcoin,"Crypto, long-dated"
+holdout,Validation + test,Nov 7 - 22,KXSILVER15M,30,14950,562386.01,16,7,0.0,0.6565,0.5517,0.1047,0.0,0.1047,-0.9035,1.0747,-0.1491,"Silver up or down, 15 min",Commodities and FX
+holdout,Validation + test,Nov 7 - 22,KXSOL15M,30,16941,556088.15,11,10,0.0,0.7122,0.8046,-0.0924,0.0,-0.0924,-0.9047,0.7922,-0.3042,"Solana up or down, 15 min","Crypto, 15-minute"
+holdout,Validation + test,Nov 7 - 22,KXTEMPCHIHS,30,1102,18679.54,12,5,0.0,4.1225,3.6783,0.4441,0.0,0.4441,-0.2667,0.7716,0.1476,"Chicago temperature, hourly",Weather
+holdout,Validation + test,Nov 7 - 22,KXTEMPMIAH,30,1382,23913.74,14,5,0.0,2.9021,3.397,-0.4949,0.0,-0.4949,-2.2519,0.8715,-0.7386,"Miami temperature, hourly",Weather
+holdout,Validation + test,Nov 7 - 22,KXWTI15M,30,24379,787406.2,21,11,0.0,0.7478,0.7131,0.0347,0.0,0.0347,-0.3776,0.5616,-0.1921,"WTI crude oil up or down, 15 min",Commodities and FX
+holdout,Validation + test,Nov 7 - 22,KXXRP15M,30,32827,1158907.53,18,12,0.0,0.6803,0.9419,-0.2616,0.0,-0.2616,-0.9284,0.2478,-0.4916,"XRP up or down, 15 min","Crypto, 15-minute"
+holdout,Validation + test,Nov 7 - 22,KXZEC15M,30,10107,219180.83,8,5,0.0,1.2026,1.4902,-0.2876,0.0,-0.2876,-3.0741,0.6404,-0.5173,"Zcash up or down, 15 min","Crypto, 15-minute"
+holdout,Validation + test,Nov 7 - 22,KXBRENT15M,300,1735,35632.9,11,9,0.0,2.6142,5.5361,-2.9219,0.0,-2.9219,-10.5048,2.1758,-3.2858,"Brent crude oil up or down, 15 min",Commodities and FX
+holdout,Validation + test,Nov 7 - 22,KXBTC50VS100,300,1839,121269.75,1,9,0.0,2.2008,2.004,0.1968,0.0,0.1968,-0.0231,0.7955,-0.1715,Bitcoin: $50k before $100k,"Crypto, long-dated"
+holdout,Validation + test,Nov 7 - 22,KXCOPPER15M,300,2742,29885.23,10,6,0.0,1.7175,3.0994,-1.382,0.0,-1.382,-4.6803,1.6178,-1.6261,"Copper up or down, 15 min",Commodities and FX
+holdout,Validation + test,Nov 7 - 22,KXDOGE15M,300,4510,107371.13,7,6,0.0,1.0049,2.5712,-1.5663,0.0,-1.5663,-11.3067,9.253,-1.8641,"Dogecoin up or down, 15 min","Crypto, 15-minute"
+holdout,Validation + test,Nov 7 - 22,KXETH15M,300,9910,390128.98,7,6,0.0,0.479,0.0382,0.4408,0.0,0.4408,-1.5659,3.8382,0.1318,"Ethereum up or down, 15 min","Crypto, 15-minute"
+holdout,Validation + test,Nov 7 - 22,KXGOLD15M,300,25919,1266185.1,13,8,0.0,0.5891,-2.0254,2.6145,0.0,2.6145,0.8931,4.6017,2.2927,"Gold up or down, 15 min",Commodities and FX
+holdout,Validation + test,Nov 7 - 22,KXGOLDH,300,786,16548.81,24,5,0.0,2.317,-0.4239,2.7409,0.0,2.7409,-0.6036,6.378,2.378,"Gold price, hourly",Commodities and FX
+holdout,Validation + test,Nov 7 - 22,KXHIGHCHI,300,1348,9229.63,24,5,0.0,0.8583,0.4425,0.4158,0.0,0.4158,0.2376,0.6004,0.1839,Chicago daily high temperature,Weather
+holdout,Validation + test,Nov 7 - 22,KXHIGHLAX,300,1099,14982.17,30,6,0.0,1.1529,0.5139,0.6391,0.0,0.6391,-0.1666,1.2812,0.3701,Los Angeles daily high temperature,Weather
+holdout,Validation + test,Nov 7 - 22,KXNATGAS15M,300,5411,96646.03,15,7,0.0,1.7195,3.1972,-1.4777,0.0,-1.4777,-4.0298,0.4353,-1.816,"Natural gas up or down, 15 min",Commodities and FX
+holdout,Validation + test,Nov 7 - 22,KXPALLADIUM15M,300,1158,13150.95,7,6,0.0,2.1875,10.1611,-7.9735,0.0,-7.9735,-19.4506,5.0565,-8.3217,"Palladium up or down, 15 min",Commodities and FX
+holdout,Validation + test,Nov 7 - 22,KXPLATINUM15M,300,1604,17833.83,5,5,0.0,1.7196,3.4681,-1.7485,0.0,-1.7485,-9.328,3.943,-2.0806,"Platinum up or down, 15 min",Commodities and FX
+holdout,Validation + test,Nov 7 - 22,KXSILVER15M,300,3066,78705.32,10,6,0.0,0.7205,4.2589,-3.5384,0.0,-3.5384,-7.5446,2.0681,-3.8788,"Silver up or down, 15 min",Commodities and FX
+holdout,Validation + test,Nov 7 - 22,KXSOL15M,300,4244,130841.92,7,6,0.0,0.9248,2.6518,-1.7269,0.0,-1.7269,-10.457,4.3479,-1.9966,"Solana up or down, 15 min","Crypto, 15-minute"
+holdout,Validation + test,Nov 7 - 22,KXTEMPCHIHS,300,551,11071.47,10,5,0.0,4.2902,5.3517,-1.0614,0.0,-1.0614,-3.5146,0.4929,-1.3524,"Chicago temperature, hourly",Weather
+holdout,Validation + test,Nov 7 - 22,KXWTI15M,300,4810,132913.05,10,8,0.0,0.6996,-1.6515,2.3511,0.0,2.3511,-2.0228,4.7775,2.0396,"WTI crude oil up or down, 15 min",Commodities and FX
+holdout,Validation + test,Nov 7 - 22,KXXRP15M,300,11853,345527.74,14,9,0.0,0.7514,-0.1526,0.904,0.0,0.904,-1.5807,3.9118,0.611,"XRP up or down, 15 min","Crypto, 15-minute"
+fresh,New data,Nov 23 - Dec 2,KXBNB15M,5,8153,160832.48,8,5,0.0,0.8147,0.9046,-0.0899,0.0,-0.0899,-0.2997,0.2743,-0.3206,"BNB up or down, 15 min","Crypto, 15-minute"
+fresh,New data,Nov 23 - Dec 2,KXBRENT15M,5,3280,61369.22,12,8,0.0,1.8606,1.0533,0.8074,0.0,0.8074,-0.3013,1.6023,0.6113,"Brent crude oil up or down, 15 min",Commodities and FX
+fresh,New data,Nov 23 - Dec 2,KXBTC15M,5,190794,15284079.02,7,6,0.0,0.2836,0.2511,0.0325,0.0,0.0325,-0.1689,0.169,-0.133,"Bitcoin up or down, 15 min","Crypto, 15-minute"
+fresh,New data,Nov 23 - Dec 2,KXCRYPTOLEAD15M,5,591,10430.56,42,7,0.0,2.9967,3.3914,-0.3947,0.0,-0.3947,-2.2947,1.6854,-0.7145,"Crypto leader, 15 min","Crypto, 15-minute"
+fresh,New data,Nov 23 - Dec 2,KXGOLD15M,5,51591,3401498.57,13,7,0.0,0.4359,0.33,0.1059,0.0,0.1059,-0.0729,0.2858,-0.1038,"Gold up or down, 15 min",Commodities and FX
+fresh,New data,Nov 23 - Dec 2,KXGTEMP,5,647,7592.6,2,6,0.0,0.7715,0.1828,0.5886,0.0,0.5886,0.2825,0.7642,0.4522,Hottest year on record,Weather
+fresh,New data,Nov 23 - Dec 2,KXNATGAS15M,5,7446,162239.98,11,7,0.0,2.362,1.7677,0.5943,0.0,0.5943,-0.2161,1.2717,0.3548,"Natural gas up or down, 15 min",Commodities and FX
+fresh,New data,Nov 23 - Dec 2,KXPALLADIUM15M,5,2438,40414.06,8,5,0.0,2.9512,2.088,0.8632,0.0,0.8632,-0.6783,1.8724,0.6193,"Palladium up or down, 15 min",Commodities and FX
+fresh,New data,Nov 23 - Dec 2,KXPLATINUM15M,5,2131,41186.32,11,6,0.0,1.0699,0.5348,0.5351,0.0,0.5351,0.0994,0.9178,0.391,"Platinum up or down, 15 min",Commodities and FX
+fresh,New data,Nov 23 - Dec 2,KXSILVER15M,5,11507,435804.97,11,6,0.0,0.5569,0.7102,-0.1534,0.0,-0.1534,-0.4074,0.1643,-0.3622,"Silver up or down, 15 min",Commodities and FX
+fresh,New data,Nov 23 - Dec 2,KXSOL15M,5,13882,352624.78,6,5,0.0,0.4617,0.562,-0.1003,0.0,-0.1003,-0.5277,0.2045,-0.2637,"Solana up or down, 15 min","Crypto, 15-minute"
+fresh,New data,Nov 23 - Dec 2,KXTEMPNYCHS,5,1058,20237.31,14,5,0.0,1.5055,0.4736,1.032,0.0,1.032,0.2291,2.2371,0.8689,"New York City temperature, hourly",Weather
+fresh,New data,Nov 23 - Dec 2,KXWTI15M,5,19063,714777.97,14,7,0.0,0.7418,0.4311,0.3107,0.0,0.3107,-0.1346,0.6917,0.117,"WTI crude oil up or down, 15 min",Commodities and FX
+fresh,New data,Nov 23 - Dec 2,KXZEC15M,5,8426,187043.5,8,6,0.0,0.7291,0.7888,-0.0597,0.0,-0.0597,-0.4183,0.4556,-0.2613,"Zcash up or down, 15 min","Crypto, 15-minute"
+fresh,New data,Nov 23 - Dec 2,KXBNB15M,30,7013,116297.69,8,5,0.0,0.8272,1.1064,-0.2792,0.0,-0.2792,-1.3695,0.7996,-0.5493,"BNB up or down, 15 min","Crypto, 15-minute"
+fresh,New data,Nov 23 - Dec 2,KXBRENT15M,30,2771,47132.18,11,8,0.0,1.9164,0.2164,1.7,0.0,1.7,0.6614,2.6301,1.4705,"Brent crude oil up or down, 15 min",Commodities and FX
+fresh,New data,Nov 23 - Dec 2,KXBTC15M,30,170112,12793228.13,7,6,0.0,0.3148,0.2071,0.1078,0.0,0.1078,-0.8347,0.6746,-0.084,"Bitcoin up or down, 15 min","Crypto, 15-minute"
+fresh,New data,Nov 23 - Dec 2,KXGOLD15M,30,47132,2954441.32,12,7,0.0,0.4487,0.4422,0.0065,0.0,0.0065,-0.5388,0.5399,-0.2263,"Gold up or down, 15 min",Commodities and FX
+fresh,New data,Nov 23 - Dec 2,KXGTEMP,30,645,7573.65,2,6,0.0,0.772,0.28,0.492,0.0,0.492,0.2712,0.6748,0.3557,Hottest year on record,Weather
+fresh,New data,Nov 23 - Dec 2,KXNATGAS15M,30,6704,135421.0,10,7,0.0,2.2796,1.54,0.7396,0.0,0.7396,-0.2782,1.0697,0.4745,"Natural gas up or down, 15 min",Commodities and FX
+fresh,New data,Nov 23 - Dec 2,KXPALLADIUM15M,30,2008,31928.5,8,5,0.0,3.0967,2.4075,0.6892,0.0,0.6892,-1.7313,2.4745,0.4076,"Palladium up or down, 15 min",Commodities and FX
+fresh,New data,Nov 23 - Dec 2,KXPLATINUM15M,30,1959,34785.49,10,5,0.0,1.1259,0.1262,0.9997,0.0,0.9997,-0.3016,1.8016,0.8341,"Platinum up or down, 15 min",Commodities and FX
+fresh,New data,Nov 23 - Dec 2,KXSILVER15M,30,10564,373872.78,9,5,0.0,0.5318,0.7686,-0.2368,0.0,-0.2368,-1.114,1.1749,-0.4585,"Silver up or down, 15 min",Commodities and FX
+fresh,New data,Nov 23 - Dec 2,KXSOL15M,30,12919,305503.09,5,5,0.0,0.5122,0.8335,-0.3214,0.0,-0.3214,-0.7059,0.1008,-0.5071,"Solana up or down, 15 min","Crypto, 15-minute"
+fresh,New data,Nov 23 - Dec 2,KXTEMPNYCHS,30,981,18582.5,13,5,0.0,1.4877,-0.0241,1.5118,0.0,1.5118,0.1444,3.367,1.3437,"New York City temperature, hourly",Weather
+fresh,New data,Nov 23 - Dec 2,KXWTI15M,30,16465,587570.25,13,6,0.0,0.6949,0.3082,0.3867,0.0,0.3867,-0.3794,1.0799,0.1785,"WTI crude oil up or down, 15 min",Commodities and FX
+fresh,New data,Nov 23 - Dec 2,KXZEC15M,30,7839,169133.82,7,6,0.0,0.7856,1.21,-0.4244,0.0,-0.4244,-1.1728,0.682,-0.6449,"Zcash up or down, 15 min","Crypto, 15-minute"
+fresh,New data,Nov 23 - Dec 2,KXGOLD15M,300,15060,720598.94,9,7,0.0,0.5284,0.6434,-0.115,0.0,-0.115,-4.7394,5.7788,-0.4479,"Gold up or down, 15 min",Commodities and FX
+fresh,New data,Nov 23 - Dec 2,KXGTEMP,300,607,6834.65,2,6,0.0,0.7525,0.3152,0.4373,0.0,0.4373,0.1909,0.7441,0.3026,Hottest year on record,Weather
+fresh,New data,Nov 23 - Dec 2,KXSOL15M,300,3582,81681.63,5,5,0.0,0.8418,0.2526,0.5891,0.0,0.5891,-2.7807,2.0286,0.2256,"Solana up or down, 15 min","Crypto, 15-minute"
+fresh,New data,Nov 23 - Dec 2,KXTEMPNYCHS,300,556,11332.58,10,5,0.0,0.6131,-1.9692,2.5823,0.0,2.5823,0.0998,5.0611,2.4171,"New York City temperature, hourly",Weather
+fresh,New data,Nov 23 - Dec 2,KXWTI15M,300,4136,138216.83,8,6,0.0,0.8908,0.0085,0.8823,0.0,0.8823,-3.6211,4.4882,0.5831,"WTI crude oil up or down, 15 min",Commodities and FX
+full,Training + validation + test,Oct 13 - Nov 22,KXBNB15M,5,26353,466315.88,27,20,0.0,0.9493,1.183,-0.2337,0.0,-0.2337,-0.8792,0.339,-0.4204,"BNB up or down, 15 min","Crypto, 15-minute"
+full,Training + validation + test,Oct 13 - Nov 22,KXBRENT15M,5,12331,215815.42,37,23,0.0,2.2767,1.3258,0.9509,0.0,0.9509,0.321,1.6899,0.7035,"Brent crude oil up or down, 15 min",Commodities and FX
+full,Training + validation + test,Oct 13 - Nov 22,KXBRENTD,5,768,46210.93,51,25,0.0,4.7889,2.8298,1.9592,0.0,1.9592,0.6439,2.1804,1.6832,"Brent crude oil price, daily",Commodities and FX
+full,Training + validation + test,Oct 13 - Nov 22,KXBTC15M,5,528231,38838122.14,25,17,0.0,0.3493,0.3467,0.0026,0.0,0.0026,-0.2243,0.2433,-0.1788,"Bitcoin up or down, 15 min","Crypto, 15-minute"
+full,Training + validation + test,Oct 13 - Nov 22,KXBTC2026200,5,3474,136402.89,1,15,0.0,0.6017,0.0005,0.6012,0.0,0.6012,0.5,0.7376,0.5614,Bitcoin above $200k by 2027,"Crypto, long-dated"
+full,Training + validation + test,Oct 13 - Nov 22,KXBTC50VS100,5,8479,200483.93,1,23,0.0,1.5827,0.4496,1.1331,0.0,1.1331,0.4784,1.7371,0.8484,Bitcoin: $50k before $100k,"Crypto, long-dated"
+full,Training + validation + test,Oct 13 - Nov 22,KXBTCMAX150,5,902,12349.84,1,7,1.0,0.5617,0.0035,0.5582,0.0346,0.5236,0.4514,0.7122,0.5236,When will Bitcoin hit $150k,"Crypto, long-dated"
+full,Training + validation + test,Oct 13 - Nov 22,KXBTCMINMON,5,527,58153.39,14,18,0.0,1.2681,0.4761,0.792,0.0,0.792,0.4435,1.0016,0.4855,How low will Bitcoin get this month,"Crypto, long-dated"
+full,Training + validation + test,Oct 13 - Nov 22,KXBTCY,5,2190,56113.3,6,21,0.0,0.1494,0.0247,0.1247,0.0,0.1247,0.0501,0.2154,0.008,Bitcoin price at the end of 2026,"Crypto, long-dated"
+full,Training + validation + test,Oct 13 - Nov 22,KXCOPPER15M,5,26875,358011.02,41,22,0.0,1.9838,1.238,0.7458,0.0,0.7458,0.4827,1.0098,0.5311,"Copper up or down, 15 min",Commodities and FX
+full,Training + validation + test,Oct 13 - Nov 22,KXCRYPTOLEAD15M,5,905,25192.03,67,15,0.0,4.588,5.468,-0.8801,0.0,-0.8801,-3.1212,1.4679,-1.1937,"Crypto leader, 15 min","Crypto, 15-minute"
+full,Training + validation + test,Oct 13 - Nov 22,KXDOGE15M,5,41280,955184.95,22,18,0.0,1.0415,1.2033,-0.1618,0.0,-0.1618,-0.5627,0.2433,-0.3828,"Dogecoin up or down, 15 min","Crypto, 15-minute"
+full,Training + validation + test,Oct 13 - Nov 22,KXETH15M,5,92608,3600632.07,28,19,0.0,0.5762,0.4564,0.1199,0.0,0.1199,-0.0079,0.2582,-0.0608,"Ethereum up or down, 15 min","Crypto, 15-minute"
+full,Training + validation + test,Oct 13 - Nov 22,KXGOLD15M,5,157328,11608086.38,51,25,0.0,0.3986,0.4247,-0.0261,0.0,-0.0261,-0.2008,0.1424,-0.2005,"Gold up or down, 15 min",Commodities and FX
+full,Training + validation + test,Oct 13 - Nov 22,KXGOLDH,5,1937,43944.82,58,12,0.0,3.5099,1.1399,2.37,0.0,2.37,1.5622,3.7339,2.0479,"Gold price, hourly",Commodities and FX
+full,Training + validation + test,Oct 13 - Nov 22,KXHIGHAUS,5,934,9759.68,61,16,0.0,1.4011,0.5502,0.8509,0.0,0.8509,0.3334,1.4834,0.6144,Austin daily high temperature,Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXHIGHCHI,5,2399,18390.37,56,12,0.0,0.7711,0.2523,0.5187,0.0,0.5187,0.4069,0.6229,0.2685,Chicago daily high temperature,Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXHIGHDEN,5,650,5341.01,51,11,0.0,0.8679,0.2075,0.6604,0.0,0.6604,0.3128,1.0643,0.4355,Denver daily high temperature,Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXHIGHLAX,5,2264,33151.23,67,15,0.0,0.902,0.5587,0.3432,0.0,0.3432,-0.1249,0.7152,0.1045,Los Angeles daily high temperature,Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXHIGHMIA,5,1913,21323.86,62,14,0.0,0.7353,-2.2116,2.9469,0.0,2.9469,0.4955,6.3178,2.6679,Miami daily high temperature,Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXHIGHNY,5,2024,20868.43,43,12,0.0,0.9059,0.5042,0.4017,0.0,0.4017,0.1838,0.6238,0.1233,New York City daily high temperature,Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXHIGHTATL,5,1063,9581.28,57,16,0.0,1.0648,0.6098,0.4549,0.0,0.4549,0.19,0.7308,0.1807,Atlanta daily high temperature,Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXHIGHTHOU,5,976,7876.77,40,12,0.0,1.3126,0.8237,0.4889,0.0,0.4889,0.1623,0.8731,0.2116,Houston daily high temperature,Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXHIGHTLV,5,631,5123.61,61,17,0.0,1.0513,0.4455,0.6058,0.0,0.6058,0.4131,0.7815,0.3646,Las Vegas daily high temperature,Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXHIGHTPHX,5,596,5013.18,51,13,0.0,1.2626,1.0898,0.1728,0.0,0.1728,-0.2525,0.5935,-0.0682,Phoenix daily high temperature,Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXHIGHTSEA,5,649,5237.65,55,14,0.0,0.9289,0.5448,0.3841,0.0,0.3841,0.0889,0.6423,0.1364,Seattle daily high temperature,Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXHYPE15M,5,24551,608734.58,24,19,0.0,1.062,1.1177,-0.0557,0.0,-0.0557,-0.6085,0.6013,-0.2412,"Hyperliquid up or down, 15 min","Crypto, 15-minute"
+full,Training + validation + test,Oct 13 - Nov 22,KXIPOANTHROPIC,5,582,255601.73,8,7,0.0,0.9764,0.4557,0.5207,0.0,0.5207,0.0947,0.7674,0.4204,Anthropic IPO,Politics and companies
+full,Training + validation + test,Oct 13 - Nov 22,KXNATGAS15M,5,43176,929123.05,53,27,0.0,1.577,1.1587,0.4183,0.0,0.4183,-0.17,0.8474,0.1838,"Natural gas up or down, 15 min",Commodities and FX
+full,Training + validation + test,Oct 13 - Nov 22,KXNEAR15M,5,20483,283174.54,23,17,0.0,0.6917,0.979,-0.2872,0.0,-0.2872,-0.6215,0.0831,-0.4346,"NEAR up or down, 15 min","Crypto, 15-minute"
+full,Training + validation + test,Oct 13 - Nov 22,KXPALLADIUM15M,5,15592,257228.22,36,24,0.0,2.5872,1.7935,0.7937,0.0,0.7937,-0.0078,1.4715,0.5365,"Palladium up or down, 15 min",Commodities and FX
+full,Training + validation + test,Oct 13 - Nov 22,KXPLATINUM15M,5,14730,236394.14,39,22,0.0,1.7285,1.2405,0.488,0.0,0.488,0.0929,0.8938,0.2642,"Platinum up or down, 15 min",Commodities and FX
+full,Training + validation + test,Oct 13 - Nov 22,KXRAIN,5,608,9033.65,29,9,0.0,1.3731,0.9423,0.4308,0.0,0.4308,-0.0177,0.7373,0.221,Where will it rain today,Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXSATOSHIBTCYEAR,5,1694,28757.08,1,18,0.0,0.5111,-0.0161,0.5272,0.0,0.5272,0.5,0.5475,0.4624,Will Satoshi move any Bitcoin,"Crypto, long-dated"
+full,Training + validation + test,Oct 13 - Nov 22,KXSILVER15M,5,39158,1559760.79,40,21,0.0,0.7457,1.1948,-0.4492,0.0,-0.4492,-1.1344,0.0957,-0.6642,"Silver up or down, 15 min",Commodities and FX
+full,Training + validation + test,Oct 13 - Nov 22,KXSOL15M,5,46004,1447662.04,24,20,0.0,0.7711,0.6874,0.0837,0.0,0.0837,-0.2839,0.4335,-0.1123,"Solana up or down, 15 min","Crypto, 15-minute"
+full,Training + validation + test,Oct 13 - Nov 22,KXSOL26500,5,704,7050.33,1,15,0.0,0.6824,0.1431,0.5393,0.0,0.5393,0.5006,0.6051,0.4868,Solana above $500 at the end of 2026,"Crypto, long-dated"
+full,Training + validation + test,Oct 13 - Nov 22,KXTEMPCHIHS,5,2381,39646.6,37,15,0.0,3.7293,3.1684,0.5608,0.0,0.5608,-0.3747,1.2217,0.2957,"Chicago temperature, hourly",Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXTEMPLAXHS,5,772,15236.4,20,9,0.0,4.9098,3.9916,0.9182,0.0,0.9182,-2.4912,3.3538,0.6222,"Los Angeles temperature, hourly",Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXTEMPMIAH,5,4758,93943.6,38,13,0.0,3.3281,1.9234,1.4046,0.0,1.4046,0.4591,2.1213,1.1621,"Miami temperature, hourly",Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXTEMPNYCHS,5,2219,44128.27,26,10,0.0,3.1641,1.4294,1.7347,0.0,1.7347,1.1074,2.3692,1.5417,"New York City temperature, hourly",Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXTRUMPAPPROVE,5,968,34151.75,29,7,0.0,1.8181,1.8332,-0.0151,0.0,-0.0151,-0.3014,0.6162,-0.2122,Trump approval rating,Politics and companies
+full,Training + validation + test,Oct 13 - Nov 22,KXUSDJPY15M,5,1122,40572.27,6,5,0.0,1.1736,2.424,-1.2504,0.0,-1.2504,-2.1058,-0.0398,-1.5588,"US dollar / yen up or down, 15 min",Commodities and FX
+full,Training + validation + test,Oct 13 - Nov 22,KXWTI15M,5,87872,3138988.58,54,29,0.0,0.7404,0.4814,0.2589,0.0,0.2589,0.0794,0.4339,0.0688,"WTI crude oil up or down, 15 min",Commodities and FX
+full,Training + validation + test,Oct 13 - Nov 22,KXXRP15M,5,54304,1981161.92,28,22,0.0,0.6753,0.4834,0.1919,0.0,0.1919,0.0051,0.3826,0.0009,"XRP up or down, 15 min","Crypto, 15-minute"
+full,Training + validation + test,Oct 13 - Nov 22,KXZEC15M,5,22360,500172.8,20,15,0.0,1.1222,0.9013,0.2209,0.0,0.2209,-0.309,0.5591,0.0134,"Zcash up or down, 15 min","Crypto, 15-minute"
+full,Training + validation + test,Oct 13 - Nov 22,KXBNB15M,30,23300,380151.33,27,20,0.0,1.0322,1.7104,-0.6782,0.0,-0.6782,-1.9614,0.4617,-0.8984,"BNB up or down, 15 min","Crypto, 15-minute"
+full,Training + validation + test,Oct 13 - Nov 22,KXBRENT15M,30,10515,174418.41,35,22,0.0,2.1454,1.4895,0.6559,0.0,0.6559,-0.13,1.4044,0.3794,"Brent crude oil up or down, 15 min",Commodities and FX
+full,Training + validation + test,Oct 13 - Nov 22,KXBRENTD,30,759,45325.09,50,24,0.0,4.8056,1.7457,3.0599,0.0,3.0599,0.5551,3.5474,2.7824,"Brent crude oil price, daily",Commodities and FX
+full,Training + validation + test,Oct 13 - Nov 22,KXBTC15M,30,474955,31944364.6,24,17,0.0,0.3921,0.2537,0.1385,0.0,0.1385,-0.4451,0.8372,-0.0785,"Bitcoin up or down, 15 min","Crypto, 15-minute"
+full,Training + validation + test,Oct 13 - Nov 22,KXBTC2026200,30,3464,135483.99,1,15,0.0,0.5996,0.0005,0.5991,0.0,0.5991,0.5,0.7392,0.5593,Bitcoin above $200k by 2027,"Crypto, long-dated"
+full,Training + validation + test,Oct 13 - Nov 22,KXBTC50VS100,30,8428,199189.37,1,23,0.0,1.5889,0.8817,0.7072,0.0,0.7072,0.5056,0.8544,0.4224,Bitcoin: $50k before $100k,"Crypto, long-dated"
+full,Training + validation + test,Oct 13 - Nov 22,KXBTCMAX150,30,900,12349.14,1,7,1.0,0.5617,0.0034,0.5583,0.0346,0.5237,0.4514,0.7125,0.5237,When will Bitcoin hit $150k,"Crypto, long-dated"
+full,Training + validation + test,Oct 13 - Nov 22,KXBTCMINMON,30,526,58152.28,14,18,0.0,1.2681,0.5687,0.6994,0.0,0.6994,0.3075,0.9658,0.3929,How low will Bitcoin get this month,"Crypto, long-dated"
+full,Training + validation + test,Oct 13 - Nov 22,KXBTCY,30,2181,55548.46,6,21,0.0,0.1498,0.0306,0.1192,0.0,0.1192,0.0401,0.2075,0.0025,Bitcoin price at the end of 2026,"Crypto, long-dated"
+full,Training + validation + test,Oct 13 - Nov 22,KXCOPPER15M,30,23965,297266.05,38,21,0.0,1.9622,1.502,0.4602,0.0,0.4602,-0.258,1.2629,0.2235,"Copper up or down, 15 min",Commodities and FX
+full,Training + validation + test,Oct 13 - Nov 22,KXCRYPTOLEAD15M,30,684,16306.52,61,14,0.0,4.2944,2.6814,1.613,0.0,1.613,-1.3093,4.7071,1.3137,"Crypto leader, 15 min","Crypto, 15-minute"
+full,Training + validation + test,Oct 13 - Nov 22,KXDOGE15M,30,36482,780502.75,22,18,0.0,1.0755,0.7029,0.3726,0.0,0.3726,-0.285,1.0374,0.1279,"Dogecoin up or down, 15 min","Crypto, 15-minute"
+full,Training + validation + test,Oct 13 - Nov 22,KXETH15M,30,80941,2941457.78,27,19,0.0,0.585,0.3364,0.2486,0.0,0.2486,-0.2871,0.6899,0.0417,"Ethereum up or down, 15 min","Crypto, 15-minute"
+full,Training + validation + test,Oct 13 - Nov 22,KXGOLD15M,30,138713,9660264.9,49,23,0.0,0.4036,0.509,-0.1055,0.0,-0.1055,-0.4614,0.2226,-0.2996,"Gold up or down, 15 min",Commodities and FX
+full,Training + validation + test,Oct 13 - Nov 22,KXGOLDH,30,1799,41756.91,57,12,0.0,3.1077,1.4191,1.6886,0.0,1.6886,0.516,3.487,1.3634,"Gold price, hourly",Commodities and FX
+full,Training + validation + test,Oct 13 - Nov 22,KXHIGHAUS,30,925,9706.68,61,16,0.0,1.4039,0.7226,0.6813,0.0,0.6813,0.0499,1.3762,0.4445,Austin daily high temperature,Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXHIGHCHI,30,2392,18355.6,56,12,0.0,0.771,0.3379,0.433,0.0,0.433,0.292,0.5732,0.1829,Chicago daily high temperature,Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXHIGHDEN,30,650,5341.01,51,11,0.0,0.8679,0.1933,0.6747,0.0,0.6747,0.315,1.0822,0.4497,Denver daily high temperature,Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXHIGHLAX,30,2251,32936.72,67,15,0.0,0.9032,0.7452,0.158,0.0,0.158,-0.2601,0.5286,-0.0811,Los Angeles daily high temperature,Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXHIGHMIA,30,1908,21104.39,61,14,0.0,0.7378,-2.5169,3.2547,0.0,3.2547,0.4903,7.055,2.9733,Miami daily high temperature,Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXHIGHNY,30,2003,20700.65,43,12,0.0,0.9068,0.4863,0.4205,0.0,0.4205,0.185,0.7102,0.1428,New York City daily high temperature,Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXHIGHTATL,30,1057,9535.59,57,16,0.0,1.0653,0.7594,0.3058,0.0,0.3058,0.0687,0.5345,0.0321,Atlanta daily high temperature,Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXHIGHTHOU,30,968,7778.27,39,12,0.0,1.3169,0.6997,0.6172,0.0,0.6172,0.3515,0.8943,0.3372,Houston daily high temperature,Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXHIGHTLV,30,629,5118.7,61,17,0.0,1.0528,0.5282,0.5247,0.0,0.5247,0.358,0.6748,0.2832,Las Vegas daily high temperature,Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXHIGHTPHX,30,596,5013.18,51,13,0.0,1.2626,1.1289,0.1337,0.0,0.1337,-0.3079,0.5887,-0.1073,Phoenix daily high temperature,Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXHIGHTSEA,30,646,5223.65,55,14,0.0,0.9297,0.6482,0.2815,0.0,0.2815,0.0091,0.5708,0.0342,Seattle daily high temperature,Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXHYPE15M,30,21676,482521.15,23,18,0.0,1.1344,0.9768,0.1576,0.0,0.1576,-0.8765,1.2921,-0.0623,"Hyperliquid up or down, 15 min","Crypto, 15-minute"
+full,Training + validation + test,Oct 13 - Nov 22,KXIPOANTHROPIC,30,576,255111.57,8,7,0.0,0.9773,0.3727,0.6046,0.0,0.6046,0.2123,0.9398,0.5042,Anthropic IPO,Politics and companies
+full,Training + validation + test,Oct 13 - Nov 22,KXNATGAS15M,30,39439,792562.51,51,27,0.0,1.5858,1.8108,-0.225,0.0,-0.225,-1.6723,0.9219,-0.4824,"Natural gas up or down, 15 min",Commodities and FX
+full,Training + validation + test,Oct 13 - Nov 22,KXNEAR15M,30,17731,236632.35,22,16,0.0,0.7411,2.1537,-1.4126,0.0,-1.4126,-2.5476,-0.2481,-1.5806,"NEAR up or down, 15 min","Crypto, 15-minute"
+full,Training + validation + test,Oct 13 - Nov 22,KXPALLADIUM15M,30,12392,180973.57,34,23,0.0,2.4086,2.0456,0.363,0.0,0.363,-1.0052,1.8574,0.0812,"Palladium up or down, 15 min",Commodities and FX
+full,Training + validation + test,Oct 13 - Nov 22,KXPLATINUM15M,30,13153,200573.63,38,22,0.0,1.7416,1.8389,-0.0972,0.0,-0.0972,-0.843,0.5003,-0.3401,"Platinum up or down, 15 min",Commodities and FX
+full,Training + validation + test,Oct 13 - Nov 22,KXRAIN,30,601,9010.19,28,9,0.0,1.3725,1.3883,-0.0157,0.0,-0.0157,-0.8028,0.5271,-0.2252,Where will it rain today,Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXSATOSHIBTCYEAR,30,1643,28600.76,1,18,0.0,0.5112,-0.0162,0.5273,0.0,0.5273,0.5,0.5478,0.4625,Will Satoshi move any Bitcoin,"Crypto, long-dated"
+full,Training + validation + test,Oct 13 - Nov 22,KXSILVER15M,30,33457,1240213.61,40,21,0.0,0.6586,0.7531,-0.0945,0.0,-0.0945,-0.6131,0.4582,-0.3202,"Silver up or down, 15 min",Commodities and FX
+full,Training + validation + test,Oct 13 - Nov 22,KXSOL15M,30,39437,1108698.71,24,20,0.0,0.748,0.3483,0.3997,0.0,0.3997,-0.3214,1.3137,0.1808,"Solana up or down, 15 min","Crypto, 15-minute"
+full,Training + validation + test,Oct 13 - Nov 22,KXSOL26500,30,700,7045.65,1,15,0.0,0.6825,0.1357,0.5468,0.0,0.5468,0.5084,0.6081,0.4944,Solana above $500 at the end of 2026,"Crypto, long-dated"
+full,Training + validation + test,Oct 13 - Nov 22,KXTEMPCHIHS,30,2296,38950.99,36,15,0.0,3.7353,3.9963,-0.261,0.0,-0.261,-1.3836,0.5125,-0.5282,"Chicago temperature, hourly",Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXTEMPLAXHS,30,735,14751.48,19,9,0.0,4.9927,5.5525,-0.5598,0.0,-0.5598,-4.8345,2.9274,-0.8584,"Los Angeles temperature, hourly",Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXTEMPMIAH,30,4599,89109.06,38,13,0.0,3.1224,3.6033,-0.4809,0.0,-0.4809,-1.8049,0.7106,-0.7247,"Miami temperature, hourly",Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXTEMPNYCHS,30,2122,42883.0,26,10,0.0,3.1383,1.6835,1.4548,0.0,1.4548,0.7025,2.182,1.2624,"New York City temperature, hourly",Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXTRUMPAPPROVE,30,962,33020.34,29,7,0.0,1.8292,1.4487,0.3806,0.0,0.3806,0.1275,0.5846,0.1802,Trump approval rating,Politics and companies
+full,Training + validation + test,Oct 13 - Nov 22,KXUSDJPY15M,30,961,32977.48,6,5,0.0,1.2109,2.4594,-1.2485,0.0,-1.2485,-1.9928,0.2468,-1.602,"US dollar / yen up or down, 15 min",Commodities and FX
+full,Training + validation + test,Oct 13 - Nov 22,KXWTI15M,30,74975,2586445.95,51,29,0.0,0.6759,0.5187,0.1572,0.0,0.1572,-0.0568,0.3857,-0.0546,"WTI crude oil up or down, 15 min",Commodities and FX
+full,Training + validation + test,Oct 13 - Nov 22,KXXRP15M,30,47955,1584684.6,27,21,0.0,0.7475,0.674,0.0735,0.0,0.0735,-0.4559,0.5682,-0.1494,"XRP up or down, 15 min","Crypto, 15-minute"
+full,Training + validation + test,Oct 13 - Nov 22,KXZEC15M,30,18454,371879.53,20,15,0.0,1.0996,1.5255,-0.4259,0.0,-0.4259,-2.0874,0.6375,-0.652,"Zcash up or down, 15 min","Crypto, 15-minute"
+full,Training + validation + test,Oct 13 - Nov 22,KXBNB15M,300,5818,91042.58,13,12,0.0,1.0375,-3.1056,4.1431,0.0,4.1431,-2.5224,10.4941,3.8441,"BNB up or down, 15 min","Crypto, 15-minute"
+full,Training + validation + test,Oct 13 - Nov 22,KXBRENT15M,300,2549,47786.86,24,18,0.0,2.5276,5.0826,-2.555,0.0,-2.555,-7.4357,1.309,-2.9137,"Brent crude oil up or down, 15 min",Commodities and FX
+full,Training + validation + test,Oct 13 - Nov 22,KXBTC15M,300,179677,10616511.3,15,12,0.0,0.4669,0.9605,-0.4936,0.0,-0.4936,-2.716,1.4117,-0.8198,"Bitcoin up or down, 15 min","Crypto, 15-minute"
+full,Training + validation + test,Oct 13 - Nov 22,KXBTC2026200,300,3274,111322.71,1,15,0.0,0.6118,0.002,0.6099,0.0,0.6099,0.5,0.7487,0.5705,Bitcoin above $200k by 2027,"Crypto, long-dated"
+full,Training + validation + test,Oct 13 - Nov 22,KXBTC50VS100,300,7882,194111.25,1,23,0.0,1.6126,1.283,0.3295,0.0,0.3295,0.1033,0.6295,0.0442,Bitcoin: $50k before $100k,"Crypto, long-dated"
+full,Training + validation + test,Oct 13 - Nov 22,KXBTCMAX150,300,819,12028.37,1,7,1.0,0.5634,0.0035,0.5599,0.0344,0.5255,0.4514,0.7444,0.5255,When will Bitcoin hit $150k,"Crypto, long-dated"
+full,Training + validation + test,Oct 13 - Nov 22,KXBTCY,300,2116,52238.96,6,21,0.0,0.1541,0.0174,0.1367,0.0,0.1367,0.0368,0.239,0.0158,Bitcoin price at the end of 2026,"Crypto, long-dated"
+full,Training + validation + test,Oct 13 - Nov 22,KXCOPPER15M,300,7188,83946.28,26,15,0.0,1.6847,2.1248,-0.44,0.0,-0.44,-3.0263,1.9142,-0.7098,"Copper up or down, 15 min",Commodities and FX
+full,Training + validation + test,Oct 13 - Nov 22,KXDOGE15M,300,11875,239650.22,17,15,0.0,0.9582,2.9754,-2.0172,0.0,-2.0172,-6.4845,3.0328,-2.322,"Dogecoin up or down, 15 min","Crypto, 15-minute"
+full,Training + validation + test,Oct 13 - Nov 22,KXETH15M,300,21924,695934.32,16,12,0.0,0.5281,-0.3626,0.8907,0.0,0.8907,-0.716,3.3566,0.6068,"Ethereum up or down, 15 min","Crypto, 15-minute"
+full,Training + validation + test,Oct 13 - Nov 22,KXGOLD15M,300,52034,2444513.3,25,14,0.0,0.5359,-0.9684,1.5044,0.0,1.5044,0.1104,2.8646,1.174,"Gold up or down, 15 min",Commodities and FX
+full,Training + validation + test,Oct 13 - Nov 22,KXGOLDH,300,1307,30758.37,47,11,0.0,2.329,-1.48,3.809,0.0,3.809,1.0088,6.519,3.4589,"Gold price, hourly",Commodities and FX
+full,Training + validation + test,Oct 13 - Nov 22,KXHIGHAUS,300,765,7580.67,58,16,0.0,1.218,0.7814,0.4366,0.0,0.4366,0.0315,0.7751,0.1918,Austin daily high temperature,Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXHIGHCHI,300,2215,16535.07,55,12,0.0,0.7666,0.5352,0.2314,0.0,0.2314,0.0042,0.4568,-0.0149,Chicago daily high temperature,Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXHIGHDEN,300,584,4819.5,48,11,0.0,0.8619,0.2796,0.5823,0.0,0.5823,0.1887,0.9553,0.3551,Denver daily high temperature,Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXHIGHLAX,300,2074,30851.17,67,15,0.0,0.8971,0.5496,0.3476,0.0,0.3476,-0.0918,0.7792,0.1121,Los Angeles daily high temperature,Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXHIGHMIA,300,1733,19273.36,60,14,0.0,0.659,-2.746,3.405,0.0,3.405,0.3586,7.4282,3.1249,Miami daily high temperature,Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXHIGHNY,300,1688,18251.16,43,12,0.0,0.8809,0.6401,0.2408,0.0,0.2408,-0.1307,0.6642,-0.0393,New York City daily high temperature,Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXHIGHTATL,300,993,8714.99,56,16,0.0,1.118,0.9189,0.1991,0.0,0.1991,-0.1874,0.4912,-0.0648,Atlanta daily high temperature,Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXHIGHTHOU,300,872,6978.19,39,12,0.0,1.3519,1.2181,0.1338,0.0,0.1338,-0.423,0.6613,-0.1501,Houston daily high temperature,Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXHIGHTLV,300,585,4714.39,60,17,0.0,1.0241,0.5773,0.4467,0.0,0.4467,-0.0083,0.8595,0.2127,Las Vegas daily high temperature,Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXHIGHTPHX,300,561,4731.77,49,13,0.0,1.2765,1.2399,0.0366,0.0,0.0366,-0.5645,0.6107,-0.2053,Phoenix daily high temperature,Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXHIGHTSEA,300,601,4935.83,53,14,0.0,0.8537,1.1099,-0.2562,0.0,-0.2562,-0.8776,0.3648,-0.5005,Seattle daily high temperature,Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXHYPE15M,300,5345,96820.79,17,13,0.0,1.0674,1.4679,-0.4005,0.0,-0.4005,-10.9589,7.5706,-0.6923,"Hyperliquid up or down, 15 min","Crypto, 15-minute"
+full,Training + validation + test,Oct 13 - Nov 22,KXIPOANTHROPIC,300,549,239938.92,8,7,0.0,1.0044,0.6973,0.3071,0.0,0.3071,-0.4629,0.5118,0.205,Anthropic IPO,Politics and companies
+full,Training + validation + test,Oct 13 - Nov 22,KXNATGAS15M,300,12740,223895.2,35,22,0.0,1.6089,2.4567,-0.8478,0.0,-0.8478,-3.0714,1.2194,-1.1939,"Natural gas up or down, 15 min",Commodities and FX
+full,Training + validation + test,Oct 13 - Nov 22,KXNEAR15M,300,3399,45368.86,10,9,0.0,0.9822,2.4279,-1.4457,0.0,-1.4457,-5.4339,5.5695,-1.695,"NEAR up or down, 15 min","Crypto, 15-minute"
+full,Training + validation + test,Oct 13 - Nov 22,KXPALLADIUM15M,300,2617,27558.19,19,16,0.0,2.0411,5.9801,-3.9389,0.0,-3.9389,-10.4863,2.3733,-4.2947,"Palladium up or down, 15 min",Commodities and FX
+full,Training + validation + test,Oct 13 - Nov 22,KXPLATINUM15M,300,3652,49475.65,24,17,0.0,1.7923,1.4483,0.344,0.0,0.344,-5.441,5.7521,0.004,"Platinum up or down, 15 min",Commodities and FX
+full,Training + validation + test,Oct 13 - Nov 22,KXRAIN,300,526,7716.62,28,9,0.0,1.4864,0.6199,0.8665,0.0,0.8665,-0.102,2.0927,0.6544,Where will it rain today,Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXSATOSHIBTCYEAR,300,1280,27144.02,1,17,0.0,0.5118,-0.017,0.5288,0.0,0.5288,0.5,0.5493,0.4642,Will Satoshi move any Bitcoin,"Crypto, long-dated"
+full,Training + validation + test,Oct 13 - Nov 22,KXSILVER15M,300,7723,217478.01,20,14,0.0,0.7345,0.6842,0.0503,0.0,0.0503,-3.7417,3.827,-0.2755,"Silver up or down, 15 min",Commodities and FX
+full,Training + validation + test,Oct 13 - Nov 22,KXSOL15M,300,8475,221626.54,15,13,0.0,0.7721,1.2457,-0.4736,0.0,-0.4736,-6.1015,3.4371,-0.7256,"Solana up or down, 15 min","Crypto, 15-minute"
+full,Training + validation + test,Oct 13 - Nov 22,KXSOL26500,300,666,6522.47,1,14,0.0,0.6972,0.108,0.5892,0.0,0.5892,0.551,0.659,0.5355,Solana above $500 at the end of 2026,"Crypto, long-dated"
+full,Training + validation + test,Oct 13 - Nov 22,KXTEMPCHIHS,300,1437,26135.33,30,14,0.0,3.7193,4.9735,-1.2542,0.0,-1.2542,-2.7227,-0.0966,-1.5209,"Chicago temperature, hourly",Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXTEMPMIAH,300,3384,58824.39,32,12,0.0,2.5662,2.5187,0.0476,0.0,0.0476,-3.2303,3.0556,-0.1962,"Miami temperature, hourly",Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXTEMPNYCHS,300,1498,27687.22,20,8,0.0,2.8128,1.5571,1.2558,0.0,1.2558,0.4212,2.3296,1.0571,"New York City temperature, hourly",Weather
+full,Training + validation + test,Oct 13 - Nov 22,KXTRUMPAPPROVE,300,919,30348.66,29,7,0.0,1.763,1.7693,-0.0063,0.0,-0.0063,-0.5434,0.7837,-0.2018,Trump approval rating,Politics and companies
+full,Training + validation + test,Oct 13 - Nov 22,KXWTI15M,300,21757,712646.25,34,23,0.0,0.6565,0.7019,-0.0454,0.0,-0.0454,-2.1577,1.9172,-0.3295,"WTI crude oil up or down, 15 min",Commodities and FX
+full,Training + validation + test,Oct 13 - Nov 22,KXXRP15M,300,15425,418943.97,21,16,0.0,0.731,0.016,0.715,0.0,0.715,-1.5564,3.6725,0.4197,"XRP up or down, 15 min","Crypto, 15-minute"
+full,Training + validation + test,Oct 13 - Nov 22,KXZEC15M,300,4364,69627.42,12,10,0.0,1.0295,-6.5322,7.5617,0.0,7.5617,2.7608,12.2094,7.2387,"Zcash up or down, 15 min","Crypto, 15-minute"

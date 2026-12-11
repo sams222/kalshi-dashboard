@@ -1,0 +1,92 @@
+strategy,code,net_pnl_usd,markets,n_fills,contracts,net_edge_c,name,group
+Avellaneda-Stoikov,KXTEMPCHIHS,-17.2559,9,75,309.09,-2.8897,"Chicago temperature, hourly",Weather
+Avellaneda-Stoikov,KXTEMPNYCHS,-13.9644,3,71,351.82,-2.636,"New York City temperature, hourly",Weather
+Avellaneda-Stoikov,KXCOPPER15M,-7.9769,8,191,848.15,-0.8914,"Copper up or down, 15 min",Commodities and FX
+Avellaneda-Stoikov,KXBRENT15M,-7.4652,10,103,612.11,-1.6784,"Brent crude oil up or down, 15 min",Commodities and FX
+Avellaneda-Stoikov,KXNATGAS15M,-6.1891,10,103,515.05,-3.0386,"Natural gas up or down, 15 min",Commodities and FX
+Avellaneda-Stoikov,KXTEMPMIAH,-5.8617,6,66,279.43,-1.216,"Miami temperature, hourly",Weather
+Avellaneda-Stoikov,KXPLATINUM15M,-4.3049,6,258,1030.79,-0.1411,"Platinum up or down, 15 min",Commodities and FX
+Avellaneda-Stoikov,KXBTC50VS100,-3.0332,1,80,491.65,-0.9884,Bitcoin: $50k before $100k,"Crypto, long-dated"
+Avellaneda-Stoikov,KXGOLD15M,-2.1488,5,11,70.16,-4.8505,"Gold up or down, 15 min",Commodities and FX
+Avellaneda-Stoikov,KXXRP15M,-1.8349,6,93,407.43,-0.6122,"XRP up or down, 15 min","Crypto, 15-minute"
+Avellaneda-Stoikov,KXGOLDH,-1.53,3,7,41.1,-7.4693,"Gold price, hourly",Commodities and FX
+Avellaneda-Stoikov,KXCRYPTOLEAD15M,-0.9813,4,10,36.13,6.1818,"Crypto leader, 15 min","Crypto, 15-minute"
+Avellaneda-Stoikov,KXWTI15M,-0.7876,5,56,374.93,0.1153,"WTI crude oil up or down, 15 min",Commodities and FX
+Avellaneda-Stoikov,KXHIGHMIA,-0.7209,8,43,148.19,-0.2879,Miami daily high temperature,Weather
+Avellaneda-Stoikov,KXDOGE15M,-0.6101,4,78,455.47,-0.2361,"Dogecoin up or down, 15 min","Crypto, 15-minute"
+Avellaneda-Stoikov,KXHIGHTSEA,-0.45,1,2,10.0,0.0,Seattle daily high temperature,Weather
+Avellaneda-Stoikov,KXHIGHNY,-0.3728,5,29,127.35,-0.2005,New York City daily high temperature,Weather
+Avellaneda-Stoikov,KXBNB15M,-0.34,2,5,40.0,-2.5,"BNB up or down, 15 min","Crypto, 15-minute"
+Avellaneda-Stoikov,KXETH15M,-0.2871,3,46,241.59,-0.7679,"Ethereum up or down, 15 min","Crypto, 15-minute"
+Avellaneda-Stoikov,KXSOL15M,-0.25,4,27,140.0,-0.825,"Solana up or down, 15 min","Crypto, 15-minute"
+Avellaneda-Stoikov,KXHIGHTATL,-0.1421,8,24,81.43,-0.2855,Atlanta daily high temperature,Weather
+Avellaneda-Stoikov,KXTRUMPAPPROVE,-0.0196,2,7,31.92,0.3089,Trump approval rating,Politics and companies
+Avellaneda-Stoikov,KXSILVER15M,0.0074,4,22,142.55,2.7375,"Silver up or down, 15 min",Commodities and FX
+Avellaneda-Stoikov,KXPALLADIUM15M,0.0483,7,71,390.19,0.4304,"Palladium up or down, 15 min",Commodities and FX
+Avellaneda-Stoikov,KXBTC2026200,0.05,1,1,10.0,,Bitcoin above $200k by 2027,"Crypto, long-dated"
+Avellaneda-Stoikov,KXHIGHCHI,0.05,1,2,10.0,2.5,Chicago daily high temperature,Weather
+Avellaneda-Stoikov,KXZEC15M,0.2161,2,8,49.13,,"Zcash up or down, 15 min","Crypto, 15-minute"
+Avellaneda-Stoikov,KXBTC15M,0.2592,3,17,62.08,-3.2909,"Bitcoin up or down, 15 min","Crypto, 15-minute"
+Avellaneda-Stoikov,KXHIGHLAX,0.3773,6,23,85.8,0.5972,Los Angeles daily high temperature,Weather
+Avellaneda-Stoikov,KXHYPE15M,0.4117,1,37,129.64,-0.2796,"Hyperliquid up or down, 15 min","Crypto, 15-minute"
+Model-guided,KXTEMPCHIHS,-77.5241,12,230,1169.29,0.3007,"Chicago temperature, hourly",Weather
+Model-guided,KXSOL15M,-45.473,8,606,2752.66,1.1961,"Solana up or down, 15 min","Crypto, 15-minute"
+Model-guided,KXPLATINUM15M,-32.4063,6,472,1809.51,0.2014,"Platinum up or down, 15 min",Commodities and FX
+Model-guided,KXBNB15M,-27.7454,3,272,1238.32,-2.4049,"BNB up or down, 15 min","Crypto, 15-minute"
+Model-guided,KXGOLDH,-22.3525,13,155,924.91,1.4084,"Gold price, hourly",Commodities and FX
+Model-guided,KXNATGAS15M,-22.1798,10,1761,6050.15,0.2538,"Natural gas up or down, 15 min",Commodities and FX
+Model-guided,KXBRENT15M,-20.9506,9,486,2449.13,-0.6822,"Brent crude oil up or down, 15 min",Commodities and FX
+Model-guided,KXBTC15M,-18.0768,5,178,711.05,-0.4124,"Bitcoin up or down, 15 min","Crypto, 15-minute"
+Model-guided,KXGOLD15M,-15.1518,7,909,5982.25,-0.7317,"Gold up or down, 15 min",Commodities and FX
+Model-guided,KXTEMPMIAH,-13.8996,6,113,635.33,0.138,"Miami temperature, hourly",Weather
+Model-guided,KXNEAR15M,-7.8839,1,83,304.4,-1.0794,"NEAR up or down, 15 min","Crypto, 15-minute"
+Model-guided,KXDOGE15M,-3.2603,4,469,2374.86,0.876,"Dogecoin up or down, 15 min","Crypto, 15-minute"
+Model-guided,KXHIGHMIA,-0.173,8,22,115.05,0.2937,Miami daily high temperature,Weather
+Model-guided,KXHIGHNY,0.106,3,11,41.97,0.2617,New York City daily high temperature,Weather
+Model-guided,KXHIGHTATL,0.1077,8,16,73.62,-0.39,Atlanta daily high temperature,Weather
+Model-guided,KXHIGHLAX,0.2267,7,9,59.65,0.6724,Los Angeles daily high temperature,Weather
+Model-guided,KXTRUMPAPPROVE,0.7242,1,2,13.94,1.2826,Trump approval rating,Politics and companies
+Model-guided,KXCOPPER15M,1.101,8,719,3036.1,-0.6481,"Copper up or down, 15 min",Commodities and FX
+Model-guided,KXBTC50VS100,4.9802,1,110,592.54,1.4317,Bitcoin: $50k before $100k,"Crypto, long-dated"
+Model-guided,KXCRYPTOLEAD15M,9.2979,7,44,160.75,-0.3219,"Crypto leader, 15 min","Crypto, 15-minute"
+Model-guided,KXPALLADIUM15M,9.7837,7,562,2041.09,-0.2483,"Palladium up or down, 15 min",Commodities and FX
+Model-guided,KXXRP15M,10.4004,10,1347,6653.41,-1.3871,"XRP up or down, 15 min","Crypto, 15-minute"
+Model-guided,KXTEMPNYCHS,13.8354,3,93,470.82,0.818,"New York City temperature, hourly",Weather
+Model-guided,KXETH15M,16.0066,6,798,4711.74,-0.5721,"Ethereum up or down, 15 min","Crypto, 15-minute"
+Model-guided,KXWTI15M,19.1668,7,562,3107.24,-0.5263,"WTI crude oil up or down, 15 min",Commodities and FX
+Model-guided,KXZEC15M,27.3047,3,378,1879.25,0.8223,"Zcash up or down, 15 min","Crypto, 15-minute"
+Model-guided,KXSILVER15M,33.1972,6,527,2562.69,2.0946,"Silver up or down, 15 min",Commodities and FX
+Model-guided,KXHYPE15M,43.7798,5,326,1327.15,1.3212,"Hyperliquid up or down, 15 min","Crypto, 15-minute"
+Naive (join best),KXTEMPCHIHS,-112.5403,11,345,1525.7,-1.1226,"Chicago temperature, hourly",Weather
+Naive (join best),KXXRP15M,-111.2642,11,5083,24983.42,-0.8133,"XRP up or down, 15 min","Crypto, 15-minute"
+Naive (join best),KXDOGE15M,-83.2429,4,1831,9160.14,0.0357,"Dogecoin up or down, 15 min","Crypto, 15-minute"
+Naive (join best),KXBNB15M,-71.9578,4,939,4299.87,-0.7239,"BNB up or down, 15 min","Crypto, 15-minute"
+Naive (join best),KXPLATINUM15M,-65.7604,6,1340,4476.11,-0.0205,"Platinum up or down, 15 min",Commodities and FX
+Naive (join best),KXSILVER15M,-65.0725,6,1721,8581.29,-0.0431,"Silver up or down, 15 min",Commodities and FX
+Naive (join best),KXZEC15M,-55.9616,5,1366,6611.96,-1.7659,"Zcash up or down, 15 min","Crypto, 15-minute"
+Naive (join best),KXWTI15M,-55.7692,8,1998,11145.23,0.1398,"WTI crude oil up or down, 15 min",Commodities and FX
+Naive (join best),KXPALLADIUM15M,-43.2014,7,1070,4045.09,-0.812,"Palladium up or down, 15 min",Commodities and FX
+Naive (join best),KXBRENT15M,-41.1443,10,1370,5745.12,-0.3571,"Brent crude oil up or down, 15 min",Commodities and FX
+Naive (join best),KXGOLD15M,-31.8893,7,4460,27805.76,-0.125,"Gold up or down, 15 min",Commodities and FX
+Naive (join best),KXNATGAS15M,-30.8303,10,3712,13099.52,0.0414,"Natural gas up or down, 15 min",Commodities and FX
+Naive (join best),KXNEAR15M,-27.3599,1,291,1050.47,-0.9685,"NEAR up or down, 15 min","Crypto, 15-minute"
+Naive (join best),KXBTC15M,-14.2333,5,1810,10847.26,-0.1171,"Bitcoin up or down, 15 min","Crypto, 15-minute"
+Naive (join best),KXSOL15M,-11.6705,8,2934,14116.59,0.3417,"Solana up or down, 15 min","Crypto, 15-minute"
+Naive (join best),KXTEMPMIAH,-1.9094,6,253,1035.6,-0.1932,"Miami temperature, hourly",Weather
+Naive (join best),KXHIGHMIA,-1.1694,13,139,429.62,-0.3045,Miami daily high temperature,Weather
+Naive (join best),KXHIGHTSEA,-1.0417,4,14,51.66,-0.0693,Seattle daily high temperature,Weather
+Naive (join best),KXHIGHTATL,-0.9871,11,115,380.6,-0.412,Atlanta daily high temperature,Weather
+Naive (join best),KXRAIN,-0.95,2,5,50.0,-0.4,Where will it rain today,Weather
+Naive (join best),KXHIGHCHI,-0.1887,6,35,128.47,0.1549,Chicago daily high temperature,Weather
+Naive (join best),KXBTCY,-0.1444,4,29,128.55,0.0308,Bitcoin price at the end of 2026,"Crypto, long-dated"
+Naive (join best),KXBTC2026200,0.05,1,1,10.0,,Bitcoin above $200k by 2027,"Crypto, long-dated"
+Naive (join best),KXHIGHNY,0.5005,6,86,347.63,0.0688,New York City daily high temperature,Weather
+Naive (join best),KXTRUMPAPPROVE,0.6315,2,4,15.49,0.5846,Trump approval rating,Politics and companies
+Naive (join best),KXHIGHLAX,0.7428,12,118,370.29,0.1373,Los Angeles daily high temperature,Weather
+Naive (join best),KXCRYPTOLEAD15M,7.2108,8,48,150.8,-0.7852,"Crypto leader, 15 min","Crypto, 15-minute"
+Naive (join best),KXBTC50VS100,8.1296,1,346,1867.01,0.5609,Bitcoin: $50k before $100k,"Crypto, long-dated"
+Naive (join best),KXETH15M,12.1931,8,3467,19447.39,-0.2942,"Ethereum up or down, 15 min","Crypto, 15-minute"
+Naive (join best),KXTEMPNYCHS,14.3152,3,135,638.06,0.08,"New York City temperature, hourly",Weather
+Naive (join best),KXGOLDH,30.8007,12,193,1205.44,-1.6237,"Gold price, hourly",Commodities and FX
+Naive (join best),KXHYPE15M,56.7022,5,1274,5439.28,0.3188,"Hyperliquid up or down, 15 min","Crypto, 15-minute"
+Naive (join best),KXCOPPER15M,57.6717,8,2200,7518.9,0.2969,"Copper up or down, 15 min",Commodities and FX

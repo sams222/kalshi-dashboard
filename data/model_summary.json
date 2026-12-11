@@ -1,0 +1,53 @@
+{
+ "test_window": [
+  "2026-11-15",
+  "2026-11-22"
+ ],
+ "test_trades": 210647,
+ "model": "hist_gbdt",
+ "threshold_c": 0.5,
+ "trades_kept": 51900,
+ "share_kept": 0.24638376050928806,
+ "keep_all_edge_c": 0.3468978907841081,
+ "rules": {
+  "Markout model": {
+   "edge_c": 0.7799084778420039,
+   "ci_low": 0.4988726013443081,
+   "ci_high": 1.1112323216425453
+  },
+  "Widest spread first": {
+   "edge_c": 0.8454190751445086,
+   "ci_low": 0.5461494560197847,
+   "ci_high": 1.1716777555237952
+  },
+  "Most lopsided book first": {
+   "edge_c": 0.6750626204238924,
+   "ci_low": 0.43674409779106416,
+   "ci_high": 0.8756656300014032
+  },
+  "Random": {
+   "edge_c": 0.3109441233140655,
+   "ci_low": 0.15380833431739302,
+   "ci_high": 0.44013635573210164
+  }
+ },
+ "model_minus": {
+  "Widest spread first": {
+   "diff_c": -0.06551059730250486,
+   "ci_low": -0.618962212087303,
+   "ci_high": 0.455799581927311
+  },
+  "Most lopsided book first": {
+   "diff_c": 0.10484585741811114,
+   "ci_low": -0.13057829374733446,
+   "ci_high": 0.3673157679783478
+  },
+  "Random": {
+   "diff_c": 0.4689643545279383,
+   "ci_low": 0.16089243549610333,
+   "ci_high": 0.8958614290175447
+  }
+ },
+ "test_days": 8,
+ "real_makers_net_cw_c": 0.21038028202178916
+}
