@@ -1,21 +1,18 @@
 # Who keeps the spread? Dashboard
 
 An interactive tour of our Kalshi market-making research (Team Bad Fills Only,
-CUNY Tech Prep). It opens on a real Bitcoin market from our recordings, so
-visitors see how Kalshi works before any statistics.
+CUNY Tech Prep). It introduces the spread through a Kalshi screenshot and a pair of trades
+from a 15-minute Bitcoin market we recorded.
 
 **Live app:** _add the streamlit.app link here after deploying_
 
 | Tab | What it shows |
 |---|---|
-| How Kalshi works | One real 15-minute Bitcoin market (Nov 3, 2026): its price second by second, the order book at two moments, and the markout math for a calm trade and a picked-off trade |
-| Market explorer | Pick any market (opens on Bitcoin 15-min): net edge by period, where the edge goes, and how a newcomer would have done |
-| All markets | Every market's net edge with 95% intervals, by period and horizon, plus a sortable table |
-| Spotting toxic trades | The markout model against simple rules at the same share of trades kept |
-| Informed-trading test | The PIN result that flipped on new data |
-| Could a newcomer profit? | The quoting simulation under each queue and delay assumption, and P&L by market |
-| Our data | Collection and replay pipeline, daily coverage, and the 97.4% match with Kalshi's quote feed |
-| Method and limits | The chronological split, the planned walk-forward evaluation, and open limits |
+| The research | A complete account of the Bitcoin example, the study and what the trading simulation showed |
+| The markets | Compare estimated gains across series, then inspect one series over time and see how fees and price changes affected it |
+| Predicting losses | Why the informed-trading signal fell short and how the model compared with simpler rules |
+| The simulation | Recorded and simulated trades compared over eight days, with alternative queue positions and delays |
+| Data & methodology | Collection, quote checks, the chronological split, limits and proposed weekly tests |
 
 Markets are shown by readable name (`market_names.py`); each market's Kalshi
 code is kept next to it so anyone can look it up.
@@ -26,15 +23,15 @@ code is kept next to it so anyone can look it up.
 kalshi-dashboard/
 ├── streamlit_app.py      the app (Streamlit + Plotly)
 ├── prepare_data.py       results/  ->  data/*.csv, *.json   (run after results change)
-├── build_example.py      one raw daily file  ->  the "How Kalshi works" example
+├── build_example.py      one raw daily file  ->  the Bitcoin example
 ├── market_names.py       Kalshi code -> readable name and market type
-├── data/                 everything the app reads (about 4 MB)
-├── assets/               optional kalshi_screenshot.png
+├── data/                 prepared research data (about 4 MB)
+├── assets/               editorial.css and the Kalshi market screenshot
 ├── requirements.txt
 └── .streamlit/config.toml
 ```
 
-The app reads only `data/`, so it starts fast and never needs the raw
+The app loads its data from `data/` and its styling and screenshot from `assets/`. It never needs the raw
 recordings. Every number traces back to a file in `results/`.
 
 ## Run it locally
