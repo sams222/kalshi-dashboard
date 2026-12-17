@@ -4,7 +4,7 @@ An interactive tour of our Kalshi market-making research (Team Bad Fills Only,
 CUNY Tech Prep). It introduces the spread through a Kalshi screenshot and a pair of trades
 from a 15-minute Bitcoin market we recorded.
 
-**Live app:** _add the streamlit.app link here after deploying_
+**Live site:** [kalshi.samst.xyz](https://kalshi.samst.xyz) (hosted via GitHub Pages)
 
 | Tab | What it shows |
 |---|---|
@@ -21,34 +21,43 @@ code is kept next to it so anyone can look it up.
 
 ```
 kalshi-dashboard/
-├── streamlit_app.py      the app (Streamlit + Plotly)
+├── index.html            static GitHub Pages entry point
+├── style.css             editorial stylesheet
+├── app.js                client-side data loader & interactive Plotly.js charts
+├── CNAME                 custom domain for GitHub Pages (kalshi.samst.xyz)
+├── .nojekyll             serve static files directly on GitHub Pages
+├── data/                 prepared research data (CSV & JSON)
+├── assets/               editorial.css (for Streamlit) and the Kalshi screenshot
+├── streamlit_app.py      original Streamlit + Plotly version
 ├── prepare_data.py       results/  ->  data/*.csv, *.json   (run after results change)
 ├── build_example.py      one raw daily file  ->  the Bitcoin example
 ├── market_names.py       Kalshi code -> readable name and market type
-├── data/                 prepared research data (about 4 MB)
-├── assets/               editorial.css and the Kalshi market screenshot
-├── requirements.txt
-└── .streamlit/config.toml
+└── requirements.txt
 ```
 
-The app loads its data from `data/` and its styling and screenshot from `assets/`. It never needs the raw
-recordings. Every number traces back to a file in `results/`.
+The static site loads its data directly from `data/` and its screenshot from `assets/`.
+It never needs a Python server or raw recordings. Every number traces back to a file in `results/`.
 
 ## Run it locally
 
+Serve the repository over any static HTTP server (needed so browser `fetch()` can read `data/`):
+
 ```sh
-python -m venv .venv
-# Windows PowerShell:
-.venv\Scripts\Activate.ps1
-# macOS / Linux: source .venv/bin/activate
-python -m pip install -r requirements.txt
-python -m streamlit run streamlit_app.py
+python3 -m http.server 8000
 ```
+
+Then open [http://localhost:8000](http://localhost:8000).
+
+## Deploy on GitHub Pages
+
+1. Push this repository to GitHub (`sams222/kalshi-dashboard`).
+2. In the repository's **Settings → Pages**, set **Source** to **Deploy from a branch**, select **`main`**, and set the folder to **`/ (root)`**.
+3. The root `CNAME` (`kalshi.samst.xyz`) and `.nojekyll` files are already included.
 
 ## Refresh the numbers
 
 The prepared data is included; no API keys or raw recordings are needed to run
-the app. To refresh it, regenerate `results/` in the research repository, then
+the site. To refresh it, regenerate `results/` in the research repository, then
 pass that directory explicitly:
 
 ```sh
@@ -63,17 +72,3 @@ gh release download data-2026-11-03 --repo sams222/kalshi-data --pattern "*.json
 pip install zstandard
 python build_example.py 2026-11-03.jsonl.zst
 ```
-
-## Deploy on Streamlit Community Cloud (free)
-
-1. Push this repository to GitHub.
-2. Go to [share.streamlit.io](https://share.streamlit.io), sign in with GitHub, and choose **Create app → Deploy a public app from GitHub**.
-3. Pick `sams222/kalshi-dashboard`, branch `main`, and set **Main file path** to `streamlit_app.py`.
-4. Under **Advanced settings**, choose Python 3.12 or 3.13.
-5. Optional: pick a custom subdomain, such as `kalshi-spread`, so the link reads `https://kalshi-spread.streamlit.app`.
-6. Click **Deploy**. The first build takes a few minutes; later pushes redeploy automatically.
-
-Community Cloud installs the root `requirements.txt`. The root
-`.streamlit/config.toml` supplies the theme. No app secrets are required.
-
-Then put the live link at the top of this README.

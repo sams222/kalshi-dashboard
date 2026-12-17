@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Who keeps the spread on Kalshi? | CUNY Tech Prep</title>
+  <meta name="description" content="An interactive tour of Kalshi market-making research by Team Bad Fills Only, CUNY Tech Prep.">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.plot.ly/plotly-basic-2.35.2.min.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <header class="report">
+      <div class="masthead">
+        <span><strong>CUNY Tech Prep</strong> <span class="section-name">Research</span></span>
+        <time datetime="2026-12">December 2026</time>
+      </div>
+      <h1>Who keeps the spread on Kalshi?</h1>
+      <p class="standfirst" id="standfirst">
+        We replayed 1.87 million trades to see what market makers earn.
+        All three strategies we tested lost money in our main simulation.
+      </p>
+      <div class="byline">
+        By <strong>Team Bad Fills Only</strong>
+        <div class="authors">Aly&nbsp;Hegazy, Arsh&nbsp;Anand, Sam&nbsp;Strugger, Selina&nbsp;Zhu and&nbsp;Sophia&nbsp;Scharf</div>
+      </div>
+    </header>
+
+    <nav class="tabs" role="tablist" aria-label="Research sections">
+      <button class="tab" role="tab" id="tab-research" aria-controls="panel-research" aria-selected="true" data-tab="research">The research</button>
+      <button class="tab" role="tab" id="tab-markets" aria-controls="panel-markets" aria-selected="false" data-tab="markets">The markets</button>
+      <button class="tab" role="tab" id="tab-prediction" aria-controls="panel-prediction" aria-selected="false" data-tab="prediction">Predicting losses</button>
+      <button class="tab" role="tab" id="tab-simulation" aria-controls="panel-simulation" aria-selected="false" data-tab="simulation">The simulation</button>
+      <button class="tab" role="tab" id="tab-methods" aria-controls="panel-methods" aria-selected="false" data-tab="methods">Data &amp; methodology</button>
+    </nav>
+
+    <div id="load-error" class="alert-error" hidden></div>
+
+    <section class="tab-panel" role="tabpanel" id="panel-research" aria-labelledby="tab-research"></section>
+    <section class="tab-panel" role="tabpanel" id="panel-markets" aria-labelledby="tab-markets" hidden></section>
+    <section class="tab-panel" role="tabpanel" id="panel-prediction" aria-labelledby="tab-prediction" hidden></section>
+    <section class="tab-panel" role="tabpanel" id="panel-simulation" aria-labelledby="tab-simulation" hidden></section>
+    <section class="tab-panel" role="tabpanel" id="panel-methods" aria-labelledby="tab-methods" hidden></section>
+
+    <footer class="page-footer">
+      <hr>
+      <p class="caption" id="footer-meta">Loading research data…</p>
+    </footer>
+  </main>
+</body>
+</html>

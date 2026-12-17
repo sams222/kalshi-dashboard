@@ -177,6 +177,12 @@ def main():
     args.out.mkdir(parents=True, exist_ok=True)
     path.to_csv(args.out / "example_path.csv", index=False)
     marked.to_csv(args.out / "example_trades.csv", index=False)
+    trades_summary = {
+        "n_trades": int(len(marked)),
+        "negative_share": float((marked.maker_kept_c < 0).mean()) if len(marked) else 0.0,
+        "mean_maker_kept_c": float(marked.maker_kept_c.mean()) if len(marked) else 0.0,
+    }
+    (args.out / "example_trades_summary.json").write_text(json.dumps(trades_summary, indent=1) + "\n")
     meta = {"ticker": args.ticker, "window_et": "11:30-11:45 a.m. ET, Nov 3, 2026",
             "trades": int(len(trades)), "trades_with_30s_markout": int(len(marked)),
             "mean_maker_kept_c": round(float(marked.maker_kept_c.mean()), 3),
